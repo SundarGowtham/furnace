@@ -47,9 +47,18 @@ def mlip_entry(struct, e_total):
 COMPAT = MaterialsProject2020Compatibility(check_potcar=False)
 
 
+PARTIAL = "--partial" in sys.argv  # debug on an unfinished run: read progress.jsonl, write to --out only
+OUT = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else None
+
+
 def mlip_energies(pot, S):
-    feats = json.load(open(FEAT_DIR / pot / "features.json"))
-    rel = json.load(open(FEAT_DIR / pot / "relaxed_structures.json"))
+    if PARTIAL:
+        P = [json.loads(l) for l in open(FEAT_DIR / pot / "progress.jsonl")]
+        feats = {r["formula"]: r for r in P}
+        rel = {r["formula"]: r.get("relaxed_structure") for r in P}
+    else:
+        feats = json.load(open(FEAT_DIR / pot / "features.json"))
+        rel = json.load(open(FEAT_DIR / pot / "relaxed_structures.json"))
     out = {}
     for f, r in feats.items():
         if not r.get("ok"):
@@ -146,7 +155,11 @@ def main():
         Ef[pot] = formation(E, refs, "corr_per_atom")
         Ef_raw[pot] = formation(E, refs, "raw_per_atom")
         conv[pot] = {f: v["converged"] for f, v in E.items()}
-    json.dump({"Ef": Ef, "Ef_raw": Ef_raw, "converged": conv}, open(FEAT_DIR / "derived_energies.json", "w"))
+    from pathlib import Path
+    od = Path(OUT) if PARTIAL else FEAT_DIR
+    rd = Path(OUT) if PARTIAL else RESULTS
+    od.mkdir(parents=True, exist_ok=True)
+    json.dump({"Ef": Ef, "Ef_raw": Ef_raw, "converged": conv}, open(od / "derived_energies.json", "w"))
 
     inv_int = {f for f, d in inv.items() if d.get("has_structure")}
     summ = {"script": "research/wm0/stage1_analysis.py", "git_commit": git_commit(),
@@ -209,7 +222,7 @@ def main():
         if common:
             argmin_rows.append((rid, v["clean"], [rec["most_negative"][s] for s in SOURCES]))
         out[rid] = rec
-    json.dump(out, open(FEAT_DIR / "reaction_energies.json", "w"))
+    json.dump(out, open(od / "reaction_energies.json", "w"))
 
     def agree_block(rows, clean_only):
         rs = [r for r in rows if (r[2] if len(r) == 4 else r[1]) or not clean_only]
@@ -257,7 +270,7 @@ def main():
                     "clean_full_features_both": len(full),
                     "clean_precursors_featured_both": len(pre_ok),
                     "definition": "full = every precursor and every new observed product (reduced formula) has an MP, UMA and MACE formation energy"}
-    dump(summ, RESULTS / "stage1_summary.json")
+    dump(summ, rd / ("stage1_summary_partial_%d.json" % os.getpid() if PARTIAL else "stage1_summary.json"))
     print(json.dumps(summ, indent=1, default=str)[:12000])
 
 

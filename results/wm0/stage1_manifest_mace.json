@@ -1,0 +1,45 @@
+{
+ "potential": "mace",
+ "model": "MACE-MP-0 medium",
+ "package": "mace-torch 0.3.17",
+ "checkpoint": "~/.cache/mace/20231203mace128L1_epoch199model",
+ "dtype": "float64",
+ "torch": "2.8.0+cu128",
+ "cuda": "12.8",
+ "e3nn": "0.5.1",
+ "ase": "3.30.0",
+ "gpu": "NVIDIA GeForce RTX 5090",
+ "relax_config": {
+  "_doc": "WM-0 Stage 1 relaxation settings, shared by both potentials (research/wm0/stage1_mlip.py).",
+  "optimizer": "FIRE (ase.optimize.FIRE)",
+  "cell_filter": "FrechetCellFilter (ase.filters): positions and cell relax together; cell is NOT fixed",
+  "fmax_eV_per_A": 0.05,
+  "max_steps": 500,
+  "converged_if": "max force (incl. filter stress components) <= fmax before max_steps",
+  "start": "Materials Project structure (lowest-energy entry for the formula) as given in data/structures/structures.json",
+  "embedding": "mean over atoms of the last message-passing layer's invariant (l=0) node features, evaluated at the relaxed structure",
+  "potentials": {
+   "uma": {
+    "model": "uma-s-1p1",
+    "task_name": "omat",
+    "dtype": "float32 (fairchem default)",
+    "embedding": "backbone output node_embedding[:, 0, :] after the final norm (l=0 of 4th layer), dim 128"
+   },
+   "mace": {
+    "model": "MACE-MP-0 medium (mace_mp(model='medium'), checkpoint 2023-12-03 mace128L1_epoch199)",
+    "dtype": "float64 (recommended for geometry optimization)",
+    "embedding": "get_descriptors(invariants_only=True, num_layers=-1)[:, 128:256] = invariants of the 2nd (last) interaction layer, dim 128"
+   }
+  },
+  "energy_corrections": "Raw MLIP energies are DFT-like (uncorrected). For comparison with MP, MaterialsProject2020Compatibility is applied to MLIP entries (GGA+U where MP2020 would use U: O/F compounds of Co, Cr, Fe, Mn, Mo, Ni, V, W) in the analysis step; raw (uncorrected) formation energies are reported too."
+ },
+ "git_commit": "26ce4ca",
+ "n_structures": 7521,
+ "n_ok": 7521,
+ "n_converged": 7498,
+ "emb_dim": [
+  128
+ ],
+ "total_wall_s": 12340.1,
+ "finished": "2026-12-08 12:18:44"
+}
