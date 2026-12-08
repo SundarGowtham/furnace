@@ -1,0 +1,77 @@
+{
+ "credence": {
+  "C_rules_chance": 0.69,
+  "C_learned": 0.5,
+  "C_robust": 0.5
+ },
+ "headline": [
+  "C_learned"
+ ],
+ "leverage_top": [
+  {
+   "param": "w",
+   "name": "L_MIRA -sup-> C_rules_chance",
+   "ref": [
+    "L_MIRA",
+    "C_rules_chance"
+   ],
+   "value": 0.4,
+   "d_headline": 0.0,
+   "d_root": 0.0
+  },
+  {
+   "param": "q",
+   "name": "quality of D_PG",
+   "ref": [
+    "D_PG"
+   ],
+   "value": 0.7,
+   "d_headline": 0.0,
+   "d_root": 0.0
+  }
+ ],
+ "revisits": {
+  "Q1": [
+   {
+    "x": "X_WM0",
+    "label": "WM-0: MLIP energies and embeddings on the Precursor Genome; baselines on held-out precursors",
+    "date": "2026-12-09",
+    "status": "planned",
+    "scale": 3.5,
+    "verdicts": [],
+    "class": "first"
+   }
+  ]
+ },
+ "flags": {
+  "reproposed_after_cancel": [],
+  "known_confound_reuse": [],
+  "restated_claims": [],
+  "recurring_bug_classes": [],
+  "unrepaired_cracks": []
+ },
+ "topology": {
+  "question_loops": {},
+  "loop_examples": {},
+  "betti0": 3,
+  "betti1_cycle_rank": 0,
+  "n_nodes": 9,
+  "n_edges": 6
+ },
+ "swings": [
+  {
+   "x": "X_WM0",
+   "label": "WM-0: MLIP energies and embeddings on the Precursor Genome; baselines on held-out precursors",
+   "effective_strength": 0.514,
+   "swing_all_claims": 1.364,
+   "swing_headline": 0.473,
+   "root_if_pass": 0.542,
+   "root_if_fail": 0.069
+  }
+ ],
+ "trajectory": [],
+ "tensions": {
+  "contested": [],
+  "reversals": []
+ }
+}

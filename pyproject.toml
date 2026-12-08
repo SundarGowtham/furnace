@@ -1,0 +1,35 @@
+[project]
+name = "furnace"
+version = "0.1.0"
+description = "World model of solid-state reactions (successor to MIRA)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fairchem-core>=2.21",
+    "mace-torch>=0.3.17",
+    "torch>=2.8",
+    "huggingface-hub",
+    "pymatgen",
+    "mp-api",
+    "numpy",
+    "pandas",
+    "pyarrow",
+    "scikit-learn",
+    "autograd",
+    "networkx",
+    "python-dotenv",
+]
+
+[tool.uv]
+# fairchem-core needs e3nn>=0.5; mace-torch pins e3nn==0.4.4. Override to run both
+# in one env; MACE under e3nn 0.5.1 was validated against e3nn 0.4.4
+# (see CLAUDE.md, Environment). e3nn>=0.5.6 cannot unpickle MACE-MP-0 checkpoints;
+# 0.5.1 matches 0.4.4 to 2e-15 eV/A on forces (n=10 structures).
+override-dependencies = ["e3nn==0.5.1"]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

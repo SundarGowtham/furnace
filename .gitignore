@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.env
+
+.DS_Store
+
+*.log
+
+
+# Data, weights, large outputs (repo is public)
+data/
+*.pt
+*.pth
+*.ckpt
+*.model
+*.safetensors
+*.parquet
+*.npz
+*.pkl
+run_logs/
