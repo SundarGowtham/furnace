@@ -1,0 +1,7391 @@
+{
+ "script": "research/wm0/stage0_inventory.py",
+ "git_commit": "ca52396",
+ "mira_commit": "ef0fec9",
+ "inputs": {
+  "transitions": "../MIRA/results/phase24/transitions.jsonl",
+  "pd_cache": "../MIRA/data/cache/pd_shards"
+ },
+ "n_records": 1035,
+ "n_clean": 655,
+ "n_phases": 435,
+ "n_precursors": 46,
+ "n_product_only": 389,
+ "n_noninteger_phases": 158,
+ "coverage_all_phases": {
+  "n": 435,
+  "with_structure": 265,
+  "frac": 0.6092
+ },
+ "coverage_precursors": {
+  "n": 46,
+  "with_structure": 45,
+  "frac": 0.9783
+ },
+ "coverage_products": {
+  "n": 433,
+  "with_structure": 264,
+  "frac": 0.6097
+ },
+ "coverage_clean_phases": {
+  "n": 276,
+  "with_structure": 163,
+  "frac": 0.5906
+ },
+ "coverage_clean_product_occurrences": {
+  "n": 1632,
+  "with_structure": 1322,
+  "frac": 0.81
+ },
+ "E_near_parent_coverage_clean_phases": {
+  "n": 276,
+  "with_structure_or_parent": 210,
+  "frac": 0.7609,
+  "tol_l1": 0.02,
+  "tag": "[E]"
+ },
+ "source_counts_inventory": {
+  "cache": 265,
+  "none": 170
+ },
+ "n_structures_total": 7521,
+ "source_counts_all_structures": {
+  "cache": 7406,
+  "api": 115
+ },
+ "n_reaction_chemsys": 734,
+ "reaction_chemsys_uncached": [
+  "Ag-B-H-O",
+  "Ag-H-K-O-P",
+  "Ag-Hf-O",
+  "Ag-In-O",
+  "Ag-O-Sn",
+  "Al-H-In-O",
+  "B-H-Hf-O",
+  "B-H-K-O-P",
+  "B-H-Nb-O",
+  "B-H-Ni-O",
+  "B-H-O-Ti",
+  "B-H-O-W",
+  "C-Fe-H-K-O-P",
+  "C-Fe-Hf-O",
+  "C-H-K-Li-O-P",
+  "C-Hf-K-O",
+  "Cr-H-K-O-P",
+  "Cr-Hf-O",
+  "Fe-Hf-O",
+  "Ga-Hf-O",
+  "Ga-O-W",
+  "Ge-Hf-O",
+  "H-Hf-K-O-P",
+  "H-K-Li-O-P",
+  "H-K-Mn-O-P",
+  "H-K-Ni-O-P",
+  "H-K-O-P-Sn",
+  "H-K-O-P-V",
+  "H-La-O-Sb",
+  "H-La-O-Sn",
+  "Hf-In-O",
+  "Hf-Ni-O",
+  "Hf-O-V"
+ ],
+ "candidate_rule": "lowest-energy MP polymorph per formula in the reaction's chemsys, MP e_hull <= 0.1 eV/atom, >=1 element outside ['C', 'H', 'N', 'O']",
+ "candidates_per_reaction": {
+  "n": 1035,
+  "min": 5,
+  "median": 31,
+  "max": 189,
+  "mean": 40.75
+ },
+ "n_unique_candidates": 7509,
+ "elemental_refs": {
+  "Ge": "Ge",
+  "H": "H2",
+  "Li": "Li",
+  "B": "B",
+  "C": "C",
+  "Sr": "Sr",
+  "N": "N2",
+  "Y": "Y",
+  "O": "O2",
+  "Zr": "Zr",
+  "Hf": "Hf",
+  "Nb": "Nb",
+  "W": "W",
+  "Mo": "Mo",
+  "Na": "Na",
+  "Mg": "Mg",
+  "Al": "Al",
+  "Si": "Si",
+  "Ag": "Ag",
+  "P": "P",
+  "In": "In",
+  "Sn": "Sn",
+  "Pb": "Pb",
+  "Bi": "Bi",
+  "K": "K",
+  "Sb": "Sb",
+  "Ca": "Ca",
+  "Ti": "Ti",
+  "V": "V",
+  "Cr": "Cr",
+  "Ba": "Ba",
+  "La": "La",
+  "Mn": "Mn",
+  "Fe": "Fe",
+  "Co": "Co",
+  "Ni": "Ni",
+  "Cu": "Cu",
+  "Zn": "Zn",
+  "Ga": "Ga"
+ },
+ "missing_after_cache": [
+  "Ag2B8O13",
+  "Ag2SnO3",
+  "Ag3B5O9",
+  "Ag3BO3",
+  "AgB3O5",
+  "AgBO2",
+  "AgBO3",
+  "AgSnO3",
+  "Co11O16",
+  "Cu7(W3O19)4",
+  "Fe(CO2)2",
+  "Ga2(WO4)3",
+  "Ga2WO6",
+  "Ga5W2",
+  "Hf(BH4)4",
+  "Hf10C8O",
+  "Hf11Ga10",
+  "Hf2Ag",
+  "Hf2Ga",
+  "Hf2Ga3",
+  "Hf2Ge",
+  "Hf2In5",
+  "Hf3Ga",
+  "Hf3Ge",
+  "Hf3Ge2",
+  "Hf3GeO8",
+  "Hf3In4",
+  "Hf5Ga3",
+  "Hf5Ge3",
+  "Hf5Ge4",
+  "HfAg",
+  "HfB12",
+  "HfB2",
+  "HfB2O5",
+  "HfCr2",
+  "HfCrO3",
+  "HfCrO4",
+  "HfFeO3",
+  "HfGa",
+  "HfGa2",
+  "HfGa3",
+  "HfGe2",
+  "HfGeO4",
+  "HfNiO3",
+  "HfV2",
+  "HfV2O7",
+  "InAgO2",
+  "K2AgP",
+  "K2B(PO4)2",
+  "K2Cr2(PO4)3",
+  "K2FePCO7",
+  "K2Hf2O5",
+  "K2HfO3",
+  "K2Mn3P4(HO3)4",
+  "K2MnP2O7",
+  "K2MnP4(HO2)8",
+  "K2Ni(PO3)4",
+  "K2NiP2",
+  "K2NiP2O7",
+  "K2NiP4(HO2)8",
+  "K2Sn(HO)6",
+  "K2SnP2O7",
+  "K2V(PO4)2",
+  "K2V2P4O15",
+  "K2V3(PO5)4",
+  "K2V3P4H4O19",
+  "K2V3P4O17",
+  "K2VPO6",
+  "K3B5PH2O13",
+  "K3BP2",
+  "K3BP3(HO4)3",
+  "K3Cr(HO)6",
+  "K3Cr4PO16",
+  "K3FePCO7",
+  "K3Mn4P5H3O20",
+  "K3MnH5",
+  "K3V2(PO4)3",
+  "K4C3O10",
+  "K4Hf5O12",
+  "K4HfO4",
+  "K4Mn3P6(HO3)8",
+  "K6V6P6O31",
+  "KAg(PO3)2",
+  "KB6P(H2O7)2",
+  "KCrP2O7",
+  "KFePCO7",
+  "KH7(C2O5)2",
+  "KHfO3",
+  "KMn(PO3)3",
+  "KMn2P2HO9",
+  "KMn4(PO4)3",
+  "KMn6P7O24",
+  "KMnP",
+  "KMnP2H5O9",
+  "KMnP3HO10",
+  "KMnPH2O5",
+  "KMnPO4",
+  "KNi(PO3)3",
+  "KNi3P3O11",
+  "KNi4(PO4)3",
+  "KNiPH2O5",
+  "KNiPO4",
+  "KPb2C2O7",
+  "KSn2(PO4)3",
+  "KSn4(PO4)3",
+  "KSnPO5",
+  "KV2PO8",
+  "KV3(PO4)4",
+  "KV3O7",
+  "KV3P4O17",
+  "KV4P7O24",
+  "KVP2O7",
+  "KVPHO6",
+  "KVPO5",
+  "KVPO6",
+  "Li4CO5",
+  "Mn(GaO2)2",
+  "Nb(BO2)5",
+  "Nb5VO15",
+  "Nb8O21",
+  "Nb8W9O47",
+  "NbBO4",
+  "Ni(BO2)2",
+  "Ni3(BO3)2",
+  "Ni3BO5",
+  "NiB4O7",
+  "NiB6(H8O9)2",
+  "Zn4P4H15N3O17"
+ ],
+ "fetched_from_api": [
+  "Ag2B8O13",
+  "Ag2SnO3",
+  "Ag3B5O9",
+  "Ag3BO3",
+  "AgB3O5",
+  "AgBO2",
+  "AgBO3",
+  "AgSnO3",
+  "Co11O16",
+  "Cu7(W3O19)4",
+  "Fe(CO2)2",
+  "Ga2(WO4)3",
+  "Ga2WO6",
+  "Ga5W2",
+  "Hf(BH4)4",
+  "Hf10C8O",
+  "Hf11Ga10",
+  "Hf2Ag",
+  "Hf2Ga",
+  "Hf2Ga3",
+  "Hf2Ge",
+  "Hf2In5",
+  "Hf3Ga",
+  "Hf3Ge",
+  "Hf3Ge2",
+  "Hf3GeO8",
+  "Hf3In4",
+  "Hf5Ga3",
+  "Hf5Ge3",
+  "Hf5Ge4",
+  "HfAg",
+  "HfB12",
+  "HfB2",
+  "HfB2O5",
+  "HfCr2",
+  "HfCrO3",
+  "HfCrO4",
+  "HfFeO3",
+  "HfGa",
+  "HfGa2",
+  "HfGa3",
+  "HfGe2",
+  "HfGeO4",
+  "HfNiO3",
+  "HfV2",
+  "HfV2O7",
+  "InAgO2",
+  "K2AgP",
+  "K2B(PO4)2",
+  "K2Cr2(PO4)3",
+  "K2FePCO7",
+  "K2Hf2O5",
+  "K2HfO3",
+  "K2Mn3P4(HO3)4",
+  "K2MnP2O7",
+  "K2MnP4(HO2)8",
+  "K2Ni(PO3)4",
+  "K2NiP2",
+  "K2NiP2O7",
+  "K2NiP4(HO2)8",
+  "K2Sn(HO)6",
+  "K2SnP2O7",
+  "K2V(PO4)2",
+  "K2V2P4O15",
+  "K2V3(PO5)4",
+  "K2V3P4H4O19",
+  "K2V3P4O17",
+  "K2VPO6",
+  "K3B5PH2O13",
+  "K3BP2",
+  "K3BP3(HO4)3",
+  "K3Cr(HO)6",
+  "K3Cr4PO16",
+  "K3FePCO7",
+  "K3Mn4P5H3O20",
+  "K3MnH5",
+  "K3V2(PO4)3",
+  "K4C3O10",
+  "K4Hf5O12",
+  "K4HfO4",
+  "K4Mn3P6(HO3)8",
+  "K6V6P6O31",
+  "KAg(PO3)2",
+  "KB6P(H2O7)2",
+  "KCrP2O7",
+  "KFePCO7",
+  "KH7(C2O5)2",
+  "KHfO3",
+  "KMn(PO3)3",
+  "KMn2P2HO9",
+  "KMn4(PO4)3",
+  "KMn6P7O24",
+  "KMnP",
+  "KMnP2H5O9",
+  "KMnP3HO10",
+  "KMnPH2O5",
+  "KMnPO4",
+  "KNi(PO3)3",
+  "KNi3P3O11",
+  "KNi4(PO4)3",
+  "KNiPH2O5",
+  "KNiPO4",
+  "KPb2C2O7",
+  "KSn2(PO4)3",
+  "KSn4(PO4)3",
+  "KSnPO5",
+  "KV2PO8",
+  "KV3(PO4)4",
+  "KV3O7",
+  "KV3P4O17",
+  "KV4P7O24",
+  "KVP2O7",
+  "KVPHO6",
+  "KVPO5",
+  "KVPO6",
+  "Li4CO5",
+  "Mn(GaO2)2",
+  "Nb(BO2)5",
+  "Nb5VO15",
+  "Nb8O21",
+  "Nb8W9O47",
+  "NbBO4",
+  "Ni(BO2)2",
+  "Ni3(BO3)2",
+  "Ni3BO5",
+  "NiB4O7",
+  "NiB6(H8O9)2",
+  "Zn4P4H15N3O17"
+ ],
+ "still_missing": [
+  "Co11O16",
+  "Cu7(W3O19)4",
+  "Fe(CO2)2",
+  "Hf10C8O",
+  "K4C3O10",
+  "KH7(C2O5)2",
+  "KPb2C2O7",
+  "Li4CO5",
+  "Mn(GaO2)2",
+  "Nb5VO15",
+  "Nb8O21",
+  "Nb8W9O47",
+  "Zn4P4H15N3O17"
+ ],
+ "no_structure_integer_phases": [
+  "Co11O16",
+  "Cu7(W3O19)4",
+  "Fe(CO2)2",
+  "K4C3O10",
+  "KH7(C2O5)2",
+  "KPb2C2O7",
+  "Li4CO5",
+  "Mn(GaO2)2",
+  "Nb5VO15",
+  "Nb8O21",
+  "Nb8W9O47",
+  "Zn4P4H15N3O17"
+ ],
+ "phases": {
+  "Ag2O": {
+   "formula": "Ag2O",
+   "raw_formulas": [
+    "Ag2O"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 23,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-Al-O.pkl"
+  },
+  "Al(HO)3": {
+   "formula": "Al(HO)3",
+   "raw_formulas": [
+    "Al(HO)3",
+    "Al(OH)3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 39,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Al-H-O.pkl"
+  },
+  "Ag": {
+   "formula": "Ag",
+   "raw_formulas": [
+    "Ag"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 38,
+   "n_clean_records": 18,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-As.pkl"
+  },
+  "B(HO)3": {
+   "formula": "B(HO)3",
+   "raw_formulas": [
+    "B(HO)3",
+    "B(OH)3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 34,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Al-B-H-O-Pb.pkl"
+  },
+  "AgO": {
+   "formula": "AgO",
+   "raw_formulas": [
+    "AgO"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-Al-O.pkl"
+  },
+  "BaCO3": {
+   "formula": "BaCO3",
+   "raw_formulas": [
+    "BaCO3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 81,
+   "n_clean_records": 69,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ba-C-O.pkl"
+  },
+  "BaO2": {
+   "formula": "BaO2",
+   "raw_formulas": [
+    "BaO2"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 38,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Al-Ba-O.pkl"
+  },
+  "Bi2O3": {
+   "formula": "Bi2O3",
+   "raw_formulas": [
+    "Bi2O3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 24,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Al-Bi-O.pkl"
+  },
+  "CaCO3": {
+   "formula": "CaCO3",
+   "raw_formulas": [
+    "CaCO3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 33,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Ca-O.pkl"
+  },
+  "CaO": {
+   "formula": "CaO",
+   "raw_formulas": [
+    "CaO"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 3,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Al-Ca-O.pkl"
+  },
+  "CoO": {
+   "formula": "CoO",
+   "raw_formulas": [
+    "CoO"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 46,
+   "n_clean_records": 23,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Co-O.pkl"
+  },
+  "Co3O4": {
+   "formula": "Co3O4",
+   "raw_formulas": [
+    "Co3O4"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 52,
+   "n_clean_records": 38,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Co-O.pkl"
+  },
+  "Co11O16": {
+   "formula": "Co11O16",
+   "raw_formulas": [
+    "Co11O16"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 19,
+   "n_clean_records": 14,
+   "integer": true,
+   "has_structure": false,
+   "source": "no structure"
+  },
+  "Cr2O3": {
+   "formula": "Cr2O3",
+   "raw_formulas": [
+    "Cr2O3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 30,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cr-O.pkl"
+  },
+  "CuO": {
+   "formula": "CuO",
+   "raw_formulas": [
+    "CuO"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 28,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cu-O.pkl"
+  },
+  "Fe3O4": {
+   "formula": "Fe3O4",
+   "raw_formulas": [
+    "Fe3O4"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 53,
+   "n_clean_records": 31,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Fe-O.pkl"
+  },
+  "Fe5O8": {
+   "formula": "Fe5O8",
+   "raw_formulas": [
+    "Fe5O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Fe-O.pkl"
+  },
+  "Fe2O3": {
+   "formula": "Fe2O3",
+   "raw_formulas": [
+    "Fe2O3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 68,
+   "n_clean_records": 39,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Fe-O.pkl"
+  },
+  "Fe11.1O18": {
+   "formula": "Fe11.1O18",
+   "raw_formulas": [
+    "Fe11.1O18"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe5O8",
+    "nearest": "Fe5O8",
+    "l1": 0.0063
+   }
+  },
+  "Fe(CO2)2": {
+   "formula": "Fe(CO2)2",
+   "raw_formulas": [
+    "FeC2O4"
+   ],
+   "roles": [
+    "precursor"
+   ],
+   "n_records": 45,
+   "n_clean_records": 16,
+   "integer": true,
+   "has_structure": false,
+   "source": "no structure"
+  },
+  "FeH4(CO3)2": {
+   "formula": "FeH4(CO3)2",
+   "raw_formulas": [
+    "FeC2O4(H2O)2(161344)",
+    "FeH4(CO3)2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 37,
+   "n_clean_records": 16,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Fe-H-O.pkl"
+  },
+  "Ga2O3": {
+   "formula": "Ga2O3",
+   "raw_formulas": [
+    "Ga2O3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 30,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Al-Ga-O.pkl"
+  },
+  "Ga7.92O12": {
+   "formula": "Ga7.92O12",
+   "raw_formulas": [
+    "Ga7.92O12"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 34,
+   "n_clean_records": 25,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Ga2O3",
+    "nearest": "Ga2O3",
+    "l1": 0.0048
+   }
+  },
+  "GeO2": {
+   "formula": "GeO2",
+   "raw_formulas": [
+    "GeO2"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 36,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ge-O.pkl"
+  },
+  "Ge2.6823O6": {
+   "formula": "Ge2.6823O6",
+   "raw_formulas": [
+    "Ge2.6823O6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 25,
+   "n_clean_records": 20,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Ge5O11",
+    "nearest": "Ge5O11",
+    "l1": 0.0071
+   }
+  },
+  "Ag6Ge2O7": {
+   "formula": "Ag6Ge2O7",
+   "raw_formulas": [
+    "Ag6Ge2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-Ge-N-O.pkl"
+  },
+  "Co2.94O8.73": {
+   "formula": "Co2.94O8.73",
+   "raw_formulas": [
+    "Co2.94O8.73"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "CoO4",
+    "l1": 0.1039
+   }
+  },
+  "Co22.16O32": {
+   "formula": "Co22.16O32",
+   "raw_formulas": [
+    "Co22.16O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 18,
+   "n_clean_records": 11,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Co9O13",
+    "nearest": "Co9O13",
+    "l1": 0.0001
+   }
+  },
+  "Fe23.44O32": {
+   "formula": "Fe23.44O32",
+   "raw_formulas": [
+    "Fe23.44O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe41O56",
+    "nearest": "Fe41O56",
+    "l1": 0.0002
+   }
+  },
+  "Fe11.9208O18": {
+   "formula": "Fe11.9208O18",
+   "raw_formulas": [
+    "Fe11.9208O18"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 4,
+   "n_clean_records": 3,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe2O3",
+    "nearest": "Fe2O3",
+    "l1": 0.0032
+   }
+  },
+  "FeO": {
+   "formula": "FeO",
+   "raw_formulas": [
+    "FeO"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 3,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Fe-O.pkl"
+  },
+  "Fe21.34O32": {
+   "formula": "Fe21.34O32",
+   "raw_formulas": [
+    "Fe21.34O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 3,
+   "n_clean_records": 3,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe2O3",
+    "nearest": "Fe2O3",
+    "l1": 0.0001
+   }
+  },
+  "Fe23.28O32": {
+   "formula": "Fe23.28O32",
+   "raw_formulas": [
+    "Fe23.28O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe41O56",
+    "nearest": "Fe41O56",
+    "l1": 0.0031
+   }
+  },
+  "Fe10.596O18": {
+   "formula": "Fe10.596O18",
+   "raw_formulas": [
+    "Fe10.596O18"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Fe5O8",
+    "l1": 0.0281
+   }
+  },
+  "Ba2O3.888": {
+   "formula": "Ba2O3.888",
+   "raw_formulas": [
+    "Ba2O3.888"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 3,
+   "n_clean_records": 2,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "BaO2",
+    "nearest": "BaO2",
+    "l1": 0.0127
+   }
+  },
+  "Cr2Bi28O48.08": {
+   "formula": "Cr2Bi28O48.08",
+   "raw_formulas": [
+    "Cr2Bi28O48.08"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Cr(Bi7O12)2",
+    "nearest": "Cr(Bi7O12)2",
+    "l1": 0.0008
+   }
+  },
+  "FeBi25O39": {
+   "formula": "FeBi25O39",
+   "raw_formulas": [
+    "FeBi25O39"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Bi-Fe-O.pkl"
+  },
+  "Fe11.9052O18": {
+   "formula": "Fe11.9052O18",
+   "raw_formulas": [
+    "Fe11.9052O18"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe21O32",
+    "nearest": "Fe21O32",
+    "l1": 0.0037
+   }
+  },
+  "Ge1.96Bi24O40": {
+   "formula": "Ge1.96Bi24O40",
+   "raw_formulas": [
+    "Ge1.96Bi24O40"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Ge(Bi3O5)4",
+    "nearest": "Ge(Bi3O5)4",
+    "l1": 0.0012
+   }
+  },
+  "GeBi2O5": {
+   "formula": "GeBi2O5",
+   "raw_formulas": [
+    "GeBi2O5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Bi-Ge-O.pkl"
+  },
+  "CaCrO4": {
+   "formula": "CaCrO4",
+   "raw_formulas": [
+    "CaCrO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ca-Cr-O.pkl"
+  },
+  "Cr3.003O6": {
+   "formula": "Cr3.003O6",
+   "raw_formulas": [
+    "Cr3.003O6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "CrO2",
+    "nearest": "CrO2",
+    "l1": 0.0004
+   }
+  },
+  "Co0.04Cu3.96O4": {
+   "formula": "Co0.04Cu3.96O4",
+   "raw_formulas": [
+    "Co0.04Cu3.96O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "CoCu2O3",
+    "l1": 0.3233
+   }
+  },
+  "Co18.24Cu5.76O32": {
+   "formula": "Co18.24Cu5.76O32",
+   "raw_formulas": [
+    "Co18.24Cu5.76O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Co9Cu3O16",
+    "nearest": "Co9Cu3O16",
+    "l1": 0.0086
+   }
+  },
+  "Fe10.08Co13.92O32": {
+   "formula": "Fe10.08Co13.92O32",
+   "raw_formulas": [
+    "Fe10.08Co13.92O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Fe(CoO2)2",
+    "l1": 0.0743
+   }
+  },
+  "Ga14.136Co7.784O30.016": {
+   "formula": "Ga14.136Co7.784O30.016",
+   "raw_formulas": [
+    "Ga14.136Co7.784O30.016"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Ga2CoO4",
+    "l1": 0.0271
+   }
+  },
+  "HfO2": {
+   "formula": "HfO2",
+   "raw_formulas": [
+    "HfO2"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 35,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ce-Hf-O.pkl"
+  },
+  "In2O3": {
+   "formula": "In2O3",
+   "raw_formulas": [
+    "In2O3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 37,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ba-In-O.pkl"
+  },
+  "Ag2CO3": {
+   "formula": "Ag2CO3",
+   "raw_formulas": [
+    "Ag2CO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 3,
+   "n_clean_records": 2,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-Al-C-O.pkl"
+  },
+  "K2CO3": {
+   "formula": "K2CO3",
+   "raw_formulas": [
+    "K2CO3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 47,
+   "n_clean_records": 19,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Al-C-K-O.pkl"
+  },
+  "KAgCO3": {
+   "formula": "KAgCO3",
+   "raw_formulas": [
+    "KAgCO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-C-K-Na-Nb-O.pkl"
+  },
+  "KP(HO2)2": {
+   "formula": "KP(HO2)2",
+   "raw_formulas": [
+    "KH2PO4",
+    "KH2PO4(51075)",
+    "KH2PO4(87895)",
+    "KP(HO2)2"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 32,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Al-H-K-O-P.pkl"
+  },
+  "La(HO)3": {
+   "formula": "La(HO)3",
+   "raw_formulas": [
+    "La(HO)3",
+    "La(OH)3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 39,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-H-La-O.pkl"
+  },
+  "La0.002Ag3.998": {
+   "formula": "La0.002Ag3.998",
+   "raw_formulas": [
+    "La0.002Ag3.998"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "LaAg5",
+    "l1": 0.3323
+   }
+  },
+  "Li2CO3": {
+   "formula": "Li2CO3",
+   "raw_formulas": [
+    "Li2CO3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 81,
+   "n_clean_records": 58,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Li-O.pkl"
+  },
+  "LiHO": {
+   "formula": "LiHO",
+   "raw_formulas": [
+    "LiOH"
+   ],
+   "roles": [
+    "precursor"
+   ],
+   "n_records": 45,
+   "n_clean_records": 31,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/H-Li-O.pkl"
+  },
+  "Li2O": {
+   "formula": "Li2O",
+   "raw_formulas": [
+    "Li2O"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 31,
+   "n_clean_records": 25,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Al-Li-O.pkl"
+  },
+  "LiH3O2": {
+   "formula": "LiH3O2",
+   "raw_formulas": [
+    "LiH3O2",
+    "LiOH(H2O)(9138)"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 30,
+   "n_clean_records": 24,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/H-Li-O.pkl"
+  },
+  "Hf3.9848O8": {
+   "formula": "Hf3.9848O8",
+   "raw_formulas": [
+    "Hf3.9848O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 30,
+   "n_clean_records": 23,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "HfO2",
+    "nearest": "HfO2",
+    "l1": 0.0017
+   }
+  },
+  "K4C3O10": {
+   "formula": "K4C3O10",
+   "raw_formulas": [
+    "K4C3O10"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 10,
+   "n_clean_records": 7,
+   "integer": true,
+   "has_structure": false,
+   "source": "no structure"
+  },
+  "KB5(H2O3)4": {
+   "formula": "KB5(H2O3)4",
+   "raw_formulas": [
+    "KB5(H2O3)4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/B-H-K-Li-O.pkl"
+  },
+  "KBH4": {
+   "formula": "KBH4",
+   "raw_formulas": [
+    "KBH4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/B-H-K-Li-O.pkl"
+  },
+  "KO2": {
+   "formula": "KO2",
+   "raw_formulas": [
+    "KO2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Bi-K-O.pkl"
+  },
+  "LiBO2": {
+   "formula": "LiBO2",
+   "raw_formulas": [
+    "LiBO2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/B-Li-Mo-O.pkl"
+  },
+  "K4H6C2O9": {
+   "formula": "K4H6C2O9",
+   "raw_formulas": [
+    "K4H6C2O9"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 13,
+   "n_clean_records": 9,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-H-K-Mo-O.pkl"
+  },
+  "Ba2P2O7": {
+   "formula": "Ba2P2O7",
+   "raw_formulas": [
+    "Ba2P2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ba-O-P.pkl"
+  },
+  "KPO4": {
+   "formula": "KPO4",
+   "raw_formulas": [
+    "KPO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/K-O-P.pkl"
+  },
+  "KHCO3": {
+   "formula": "KHCO3",
+   "raw_formulas": [
+    "KHCO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 17,
+   "n_clean_records": 7,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-H-K-Mo-O.pkl"
+  },
+  "Ba3(PO4)2": {
+   "formula": "Ba3(PO4)2",
+   "raw_formulas": [
+    "Ba3(PO4)2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ba-O-P.pkl"
+  },
+  "Ba2O3.52": {
+   "formula": "Ba2O3.52",
+   "raw_formulas": [
+    "Ba2O3.52"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "BaO2",
+    "l1": 0.058
+   }
+  },
+  "K2Ca(CO3)2": {
+   "formula": "K2Ca(CO3)2",
+   "raw_formulas": [
+    "K2Ca(CO3)2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Ca-K-Mo-O.pkl"
+  },
+  "Li1.5Co1.5O6": {
+   "formula": "Li1.5Co1.5O6",
+   "raw_formulas": [
+    "Li1.5Co1.5O6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Li4Co7O16",
+    "l1": 0.1852
+   }
+  },
+  "Li4CO5": {
+   "formula": "Li4CO5",
+   "raw_formulas": [
+    "Li4CO5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": false,
+   "source": "no structure"
+  },
+  "Li8.0008O4": {
+   "formula": "Li8.0008O4",
+   "raw_formulas": [
+    "Li8.0008O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Li2O",
+    "nearest": "Li2O",
+    "l1": 0.0
+   }
+  },
+  "In31.99952O47.99904": {
+   "formula": "In31.99952O47.99904",
+   "raw_formulas": [
+    "In31.99952O47.99904"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "In2O3",
+    "nearest": "In2O3",
+    "l1": 0.0
+   }
+  },
+  "KLiCO3": {
+   "formula": "KLiCO3",
+   "raw_formulas": [
+    "KLiCO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-K-Li-O.pkl"
+  },
+  "KP2(HO2)3": {
+   "formula": "KP2(HO2)3",
+   "raw_formulas": [
+    "KP2(HO2)3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Al-H-K-O-P.pkl"
+  },
+  "Li3PO4": {
+   "formula": "Li3PO4",
+   "raw_formulas": [
+    "Li3PO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 3,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Li-O-P.pkl"
+  },
+  "MgO": {
+   "formula": "MgO",
+   "raw_formulas": [
+    "MgO"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 38,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mg-O.pkl"
+  },
+  "MnO": {
+   "formula": "MnO",
+   "raw_formulas": [
+    "MnO"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 46,
+   "n_clean_records": 28,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-O.pkl"
+  },
+  "Mn3O4": {
+   "formula": "Mn3O4",
+   "raw_formulas": [
+    "Mn3O4"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 67,
+   "n_clean_records": 44,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-O.pkl"
+  },
+  "Mn2O3": {
+   "formula": "Mn2O3",
+   "raw_formulas": [
+    "Mn2O3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 73,
+   "n_clean_records": 42,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-O.pkl"
+  },
+  "Mn0.648Ag3.352": {
+   "formula": "Mn0.648Ag3.352",
+   "raw_formulas": [
+    "Mn0.648Ag3.352"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": null,
+    "l1": null
+   }
+  },
+  "Mn1.2Ag2.8": {
+   "formula": "Mn1.2Ag2.8",
+   "raw_formulas": [
+    "Mn1.2Ag2.8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": null,
+    "l1": null
+   }
+  },
+  "MnO2": {
+   "formula": "MnO2",
+   "raw_formulas": [
+    "MnO2"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 51,
+   "n_clean_records": 41,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-O.pkl"
+  },
+  "MoO3": {
+   "formula": "MoO3",
+   "raw_formulas": [
+    "MoO3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 31,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-Mo-O.pkl"
+  },
+  "Ag2MoO4": {
+   "formula": "Ag2MoO4",
+   "raw_formulas": [
+    "Ag2MoO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-Mo-O.pkl"
+  },
+  "PH9(NO2)2": {
+   "formula": "PH9(NO2)2",
+   "raw_formulas": [
+    "(NH4)2HPO4",
+    "N2H8HPO4(2799)"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 18,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/H-N-O-P.pkl"
+  },
+  "Ag12P4.032O15.936": {
+   "formula": "Ag12P4.032O15.936",
+   "raw_formulas": [
+    "Ag12P4.032O15.936"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Ag3PO4",
+    "nearest": "Ag3PO4",
+    "l1": 0.003
+   }
+  },
+  "P2O5": {
+   "formula": "P2O5",
+   "raw_formulas": [
+    "P2O5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 13,
+   "n_clean_records": 5,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-O-P.pkl"
+  },
+  "PH3O4": {
+   "formula": "PH3O4",
+   "raw_formulas": [
+    "PH3O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 13,
+   "n_clean_records": 2,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Al-H-O-P.pkl"
+  },
+  "AlPO4": {
+   "formula": "AlPO4",
+   "raw_formulas": [
+    "AlPO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Al-O-P.pkl"
+  },
+  "Mn3.64O4": {
+   "formula": "Mn3.64O4",
+   "raw_formulas": [
+    "Mn3.64O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "MnO",
+    "l1": 0.0471
+   }
+  },
+  "BaO": {
+   "formula": "BaO",
+   "raw_formulas": [
+    "BaO"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Al-Ba-O.pkl"
+  },
+  "BaMoO4": {
+   "formula": "BaMoO4",
+   "raw_formulas": [
+    "BaMoO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ba-Mo-O.pkl"
+  },
+  "PH6NO4": {
+   "formula": "PH6NO4",
+   "raw_formulas": [
+    "NH4H2PO4",
+    "NH4H2PO4(28154)",
+    "PH6NO4"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 53,
+   "n_clean_records": 21,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/H-N-O-P.pkl"
+  },
+  "BaPHO4": {
+   "formula": "BaPHO4",
+   "raw_formulas": [
+    "BaPHO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ba-H-O-P.pkl"
+  },
+  "Bi2(MoO4)3": {
+   "formula": "Bi2(MoO4)3",
+   "raw_formulas": [
+    "Bi2(MoO4)3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Bi-Mo-O.pkl"
+  },
+  "BiPO4": {
+   "formula": "BiPO4",
+   "raw_formulas": [
+    "BiPO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ba-Bi-O-P.pkl"
+  },
+  "Mg15.712Co16.288O32": {
+   "formula": "Mg15.712Co16.288O32",
+   "raw_formulas": [
+    "Mg15.712Co16.288O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "MgCoO2",
+    "nearest": "MgCoO2",
+    "l1": 0.009
+   }
+  },
+  "Mn7.9992Co16.0008O32": {
+   "formula": "Mn7.9992Co16.0008O32",
+   "raw_formulas": [
+    "Mn7.9992Co16.0008O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Mn(CoO2)2",
+    "nearest": "Mn(CoO2)2",
+    "l1": 0.0
+   }
+  },
+  "Mo3.9O8": {
+   "formula": "Mo3.9O8",
+   "raw_formulas": [
+    "Mo3.9O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "MoO2",
+    "nearest": "MoO2",
+    "l1": 0.0112
+   }
+  },
+  "Mg6MnO8": {
+   "formula": "Mg6MnO8",
+   "raw_formulas": [
+    "Mg6MnO8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mg-Mn-O.pkl"
+  },
+  "Mn5O8": {
+   "formula": "Mn5O8",
+   "raw_formulas": [
+    "Mn5O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 15,
+   "n_clean_records": 8,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-O.pkl"
+  },
+  "MnMoO4": {
+   "formula": "MnMoO4",
+   "raw_formulas": [
+    "MnMoO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-Mo-O.pkl"
+  },
+  "MoO2": {
+   "formula": "MoO2",
+   "raw_formulas": [
+    "MoO2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 7,
+   "n_clean_records": 3,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-Mo-O.pkl"
+  },
+  "Ag3PO4": {
+   "formula": "Ag3PO4",
+   "raw_formulas": [
+    "Ag3PO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-O-P.pkl"
+  },
+  "Na2CO3": {
+   "formula": "Na2CO3",
+   "raw_formulas": [
+    "Na2CO3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 18,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Na-O.pkl"
+  },
+  "NaCO3": {
+   "formula": "NaCO3",
+   "raw_formulas": [
+    "NaCO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Na-O.pkl"
+  },
+  "Nb2O5": {
+   "formula": "Nb2O5",
+   "raw_formulas": [
+    "Nb2O5"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 24,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Nb-O.pkl"
+  },
+  "Nb16.8O42": {
+   "formula": "Nb16.8O42",
+   "raw_formulas": [
+    "Nb16.8O42"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 28,
+   "n_clean_records": 19,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Nb2O5",
+    "nearest": "Nb2O5",
+    "l1": 0.0
+   }
+  },
+  "NiO": {
+   "formula": "NiO",
+   "raw_formulas": [
+    "NiO"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 34,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ni-O.pkl"
+  },
+  "Ni0.96O1": {
+   "formula": "Ni0.96O1",
+   "raw_formulas": [
+    "Ni0.96O1"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 15,
+   "n_clean_records": 13,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Ni15O16",
+    "nearest": "Ni15O16",
+    "l1": 0.0118
+   }
+  },
+  "PbO": {
+   "formula": "PbO",
+   "raw_formulas": [
+    "PbO"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 19,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-O-Pb.pkl"
+  },
+  "Pb3O4": {
+   "formula": "Pb3O4",
+   "raw_formulas": [
+    "Pb3O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 34,
+   "n_clean_records": 17,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-O-Pb.pkl"
+  },
+  "Pb2O3": {
+   "formula": "Pb2O3",
+   "raw_formulas": [
+    "Pb2O3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 19,
+   "n_clean_records": 7,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-O-Pb.pkl"
+  },
+  "Nb1Bi3O6.9984": {
+   "formula": "Nb1Bi3O6.9984",
+   "raw_formulas": [
+    "Nb1Bi3O6.9984"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "NbBi3O7",
+    "nearest": "NbBi3O7",
+    "l1": 0.0001
+   }
+  },
+  "Pb3O5": {
+   "formula": "Pb3O5",
+   "raw_formulas": [
+    "Pb3O5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-O-Pb.pkl"
+  },
+  "Nb2CoO6": {
+   "formula": "Nb2CoO6",
+   "raw_formulas": [
+    "Nb2CoO6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Co-Nb-O.pkl"
+  },
+  "Ni1O0.96": {
+   "formula": "Ni1O0.96",
+   "raw_formulas": [
+    "Ni1O0.96"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "NiO",
+    "l1": 0.0204
+   }
+  },
+  "Co15.97622091Ni8.02377909O32": {
+   "formula": "Co15.97622091Ni8.02377909O32",
+   "raw_formulas": [
+    "Co15.97622091Ni8.02377909O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Co2NiO4",
+    "nearest": "Co2NiO4",
+    "l1": 0.0008
+   }
+  },
+  "Na4P2O7": {
+   "formula": "Na4P2O7",
+   "raw_formulas": [
+    "Na4P2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Na-O-P.pkl"
+  },
+  "Na2PHO4": {
+   "formula": "Na2PHO4",
+   "raw_formulas": [
+    "Na2PHO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/H-Na-O-P.pkl"
+  },
+  "NaNbO3": {
+   "formula": "NaNbO3",
+   "raw_formulas": [
+    "NaNbO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Na-Nb-O.pkl"
+  },
+  "PH5NO4": {
+   "formula": "PH5NO4",
+   "raw_formulas": [
+    "PH5NO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 17,
+   "n_clean_records": 10,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/H-N-O-P.pkl"
+  },
+  "Nb12O29": {
+   "formula": "Nb12O29",
+   "raw_formulas": [
+    "Nb12O29"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 7,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Nb-O.pkl"
+  },
+  "Nb2NiO6": {
+   "formula": "Nb2NiO6",
+   "raw_formulas": [
+    "Nb2NiO6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Nb-Ni-O.pkl"
+  },
+  "Nb8O21": {
+   "formula": "Nb8O21",
+   "raw_formulas": [
+    "Nb8O21"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": false,
+   "source": "no structure"
+  },
+  "Nb2PbO6": {
+   "formula": "Nb2PbO6",
+   "raw_formulas": [
+    "Nb2PbO6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Nb-O-Pb.pkl"
+  },
+  "Sb2O3": {
+   "formula": "Sb2O3",
+   "raw_formulas": [
+    "Sb2O3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 11,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-O-Sb.pkl"
+  },
+  "SiO2": {
+   "formula": "SiO2",
+   "raw_formulas": [
+    "SiO2"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 28,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Si.pkl"
+  },
+  "SnO2": {
+   "formula": "SnO2",
+   "raw_formulas": [
+    "SnO2"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 36,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Sn.pkl"
+  },
+  "Ag3.9132Sn0.0868": {
+   "formula": "Ag3.9132Sn0.0868",
+   "raw_formulas": [
+    "Ag3.9132Sn0.0868"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Ag3Sn",
+    "l1": 0.4566
+   }
+  },
+  "Sn1.12O4": {
+   "formula": "Sn1.12O4",
+   "raw_formulas": [
+    "Sn1.12O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Sn3O8",
+    "l1": 0.108
+   }
+  },
+  "Ag3.672Sn0.328": {
+   "formula": "Ag3.672Sn0.328",
+   "raw_formulas": [
+    "Ag3.672Sn0.328"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Ag3Sn",
+    "l1": 0.336
+   }
+  },
+  "SrCO3": {
+   "formula": "SrCO3",
+   "raw_formulas": [
+    "SrCO3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 11,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-O-Sr.pkl"
+  },
+  "TiO2": {
+   "formula": "TiO2",
+   "raw_formulas": [
+    "TiO2"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 26,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Ti.pkl"
+  },
+  "V2O3": {
+   "formula": "V2O3",
+   "raw_formulas": [
+    "V2O3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 46,
+   "n_clean_records": 22,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-V.pkl"
+  },
+  "V2O5": {
+   "formula": "V2O5",
+   "raw_formulas": [
+    "V2O5"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 60,
+   "n_clean_records": 31,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-V.pkl"
+  },
+  "V4Ag2O11": {
+   "formula": "V4Ag2O11",
+   "raw_formulas": [
+    "V4Ag2O11"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-O-V.pkl"
+  },
+  "VAgO3": {
+   "formula": "VAgO3",
+   "raw_formulas": [
+    "VAgO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-O-V.pkl"
+  },
+  "V4Ag12O15.99936": {
+   "formula": "V4Ag12O15.99936",
+   "raw_formulas": [
+    "V4Ag12O15.99936"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "VAg3O4",
+    "nearest": "VAg3O4",
+    "l1": 0.0
+   }
+  },
+  "SbO2": {
+   "formula": "SbO2",
+   "raw_formulas": [
+    "SbO2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 15,
+   "n_clean_records": 6,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-O-Sb.pkl"
+  },
+  "Sn1.808O4": {
+   "formula": "Sn1.808O4",
+   "raw_formulas": [
+    "Sn1.808O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 19,
+   "n_clean_records": 18,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "SnO2",
+    "l1": 0.0441
+   }
+  },
+  "Sn1.824O4": {
+   "formula": "Sn1.824O4",
+   "raw_formulas": [
+    "Sn1.824O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "SnO2",
+    "l1": 0.0403
+   }
+  },
+  "Sn1.4O4": {
+   "formula": "Sn1.4O4",
+   "raw_formulas": [
+    "Sn1.4O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Sn3O8",
+    "l1": 0.0269
+   }
+  },
+  "Ti3.5804O8": {
+   "formula": "Ti3.5804O8",
+   "raw_formulas": [
+    "Ti3.5804O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 4,
+   "n_clean_records": 4,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Ti3O7",
+    "nearest": "Ti3O7",
+    "l1": 0.0184
+   }
+  },
+  "VO2": {
+   "formula": "VO2",
+   "raw_formulas": [
+    "VO2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 6,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-V.pkl"
+  },
+  "BaV2O6": {
+   "formula": "BaV2O6",
+   "raw_formulas": [
+    "BaV2O6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ba-O-V.pkl"
+  },
+  "Si1.74Bi24O40": {
+   "formula": "Si1.74Bi24O40",
+   "raw_formulas": [
+    "Si1.74Bi24O40"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Si(Bi3O5)5",
+    "nearest": "Si(Bi3O5)5",
+    "l1": 0.0042
+   }
+  },
+  "SiBi2O5": {
+   "formula": "SiBi2O5",
+   "raw_formulas": [
+    "SiBi2O5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Bi-O-Si.pkl"
+  },
+  "Ti(Bi3O5)4": {
+   "formula": "Ti(Bi3O5)4",
+   "raw_formulas": [
+    "Ti(Bi3O5)4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Bi-O-Ti.pkl"
+  },
+  "Bi": {
+   "formula": "Bi",
+   "raw_formulas": [
+    "Bi"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Bi-Mg.pkl"
+  },
+  "VBiO4": {
+   "formula": "VBiO4",
+   "raw_formulas": [
+    "VBiO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Bi-O-V.pkl"
+  },
+  "V2.7Bi24.3O42": {
+   "formula": "V2.7Bi24.3O42",
+   "raw_formulas": [
+    "V2.7Bi24.3O42"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "V2Bi24O41",
+    "nearest": "V2Bi24O41",
+    "l1": 0.0186
+   }
+  },
+  "V2Bi4O11": {
+   "formula": "V2Bi4O11",
+   "raw_formulas": [
+    "V2Bi4O11"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Bi-O-V.pkl"
+  },
+  "CaV2O6": {
+   "formula": "CaV2O6",
+   "raw_formulas": [
+    "CaV2O6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ca-O-V.pkl"
+  },
+  "Co15.99445545Sn8.00554455O32": {
+   "formula": "Co15.99445545Sn8.00554455O32",
+   "raw_formulas": [
+    "Co15.99445545Sn8.00554455O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Co2SnO4",
+    "nearest": "Co2SnO4",
+    "l1": 0.0002
+   }
+  },
+  "Sr6(CoO3)5": {
+   "formula": "Sr6(CoO3)5",
+   "raw_formulas": [
+    "Sr6(CoO3)5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Co-O-Sr.pkl"
+  },
+  "TiCoO3": {
+   "formula": "TiCoO3",
+   "raw_formulas": [
+    "TiCoO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Co-O-Ti.pkl"
+  },
+  "V2Co3O8": {
+   "formula": "V2Co3O8",
+   "raw_formulas": [
+    "V2Co3O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Co-O-V.pkl"
+  },
+  "Sr2SiO4": {
+   "formula": "Sr2SiO4",
+   "raw_formulas": [
+    "Sr2SiO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-O-Si-Sr.pkl"
+  },
+  "SrSnO3": {
+   "formula": "SrSnO3",
+   "raw_formulas": [
+    "SrSnO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-O-Sn-Sr.pkl"
+  },
+  "Sr2SnO4": {
+   "formula": "Sr2SnO4",
+   "raw_formulas": [
+    "Sr2SnO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-O-Sn-Sr.pkl"
+  },
+  "Sr1Ti1O2.9793": {
+   "formula": "Sr1Ti1O2.9793",
+   "raw_formulas": [
+    "Sr1Ti1O2.9793"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "SrTiO3",
+    "nearest": "SrTiO3",
+    "l1": 0.0033
+   }
+  },
+  "Sr2V2O7": {
+   "formula": "Sr2V2O7",
+   "raw_formulas": [
+    "Sr2V2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Sr-V.pkl"
+  },
+  "Sr5V3O13": {
+   "formula": "Sr5V3O13",
+   "raw_formulas": [
+    "Sr5V3O13"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Sr-V.pkl"
+  },
+  "Sr3V2O8": {
+   "formula": "Sr3V2O8",
+   "raw_formulas": [
+    "Sr3V2O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Sr-V.pkl"
+  },
+  "WO3": {
+   "formula": "WO3",
+   "raw_formulas": [
+    "WO3",
+    "WO3(1620)",
+    "WO3(32001)"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 30,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-O-W.pkl"
+  },
+  "Y2O3": {
+   "formula": "Y2O3",
+   "raw_formulas": [
+    "Y2O3"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 30,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Y.pkl"
+  },
+  "ZnO": {
+   "formula": "ZnO",
+   "raw_formulas": [
+    "ZnO"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 30,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Zn.pkl"
+  },
+  "Zn1.965O1.98": {
+   "formula": "Zn1.965O1.98",
+   "raw_formulas": [
+    "Zn1.965O1.98"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 7,
+   "n_clean_records": 5,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "ZnO",
+    "nearest": "ZnO",
+    "l1": 0.0038
+   }
+  },
+  "ZrO2": {
+   "formula": "ZrO2",
+   "raw_formulas": [
+    "ZrO2"
+   ],
+   "roles": [
+    "precursor",
+    "product"
+   ],
+   "n_records": 45,
+   "n_clean_records": 35,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Zr.pkl"
+  },
+  "Zn2O1.94": {
+   "formula": "Zn2O1.94",
+   "raw_formulas": [
+    "Zn2O1.94"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 12,
+   "n_clean_records": 10,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "ZnO",
+    "nearest": "ZnO",
+    "l1": 0.0152
+   }
+  },
+  "Zn1.96O2": {
+   "formula": "Zn1.96O2",
+   "raw_formulas": [
+    "Zn1.96O2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 11,
+   "n_clean_records": 8,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "ZnO",
+    "nearest": "ZnO",
+    "l1": 0.0101
+   }
+  },
+  "Bi35W5O67.52": {
+   "formula": "Bi35W5O67.52",
+   "raw_formulas": [
+    "Bi35W5O67.52"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Bi17(WO11)3",
+    "l1": 0.0202
+   }
+  },
+  "Bi2WO6": {
+   "formula": "Bi2WO6",
+   "raw_formulas": [
+    "Bi2WO6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Bi-O-W.pkl"
+  },
+  "CaWO4": {
+   "formula": "CaWO4",
+   "raw_formulas": [
+    "CaWO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Ca-O-W.pkl"
+  },
+  "CoWO4": {
+   "formula": "CoWO4",
+   "raw_formulas": [
+    "CoWO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Co-O-W.pkl"
+  },
+  "Zn2.96Co21.04O31.68": {
+   "formula": "Zn2.96Co21.04O31.68",
+   "raw_formulas": [
+    "Zn2.96Co21.04O31.68"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Zn2Co9O13",
+    "l1": 0.0603
+   }
+  },
+  "Zr3.776O8": {
+   "formula": "Zr3.776O8",
+   "raw_formulas": [
+    "Zr3.776O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 7,
+   "n_clean_records": 7,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Zr19O40",
+    "nearest": "Zr19O40",
+    "l1": 0.0028
+   }
+  },
+  "Y2WO6": {
+   "formula": "Y2WO6",
+   "raw_formulas": [
+    "Y2WO6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-W-Y.pkl"
+  },
+  "ZnWO4": {
+   "formula": "ZnWO4",
+   "raw_formulas": [
+    "ZnWO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-W-Zn.pkl"
+  },
+  "Y0.32Zr1.68O3.84": {
+   "formula": "Y0.32Zr1.68O3.84",
+   "raw_formulas": [
+    "Y0.32Zr1.68O3.84"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "YZr5O12",
+    "nearest": "YZr5O12",
+    "l1": 0.0198
+   }
+  },
+  "Fe7.784O12": {
+   "formula": "Fe7.784O12",
+   "raw_formulas": [
+    "Fe7.784O12"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 6,
+   "n_clean_records": 4,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe21O32",
+    "nearest": "Fe21O32",
+    "l1": 0.0056
+   }
+  },
+  "Fe(CoO2)2": {
+   "formula": "Fe(CoO2)2",
+   "raw_formulas": [
+    "Fe(CoO2)2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Co-Fe-O.pkl"
+  },
+  "In31.648Co0.352O48": {
+   "formula": "In31.648Co0.352O48",
+   "raw_formulas": [
+    "In31.648Co0.352O48"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "InCoO3",
+    "l1": 0.3912
+   }
+  },
+  "Co23.36O32": {
+   "formula": "Co23.36O32",
+   "raw_formulas": [
+    "Co23.36O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Co29O40",
+    "nearest": "Co29O40",
+    "l1": 0.0034
+   }
+  },
+  "Cr2CuO4": {
+   "formula": "Cr2CuO4",
+   "raw_formulas": [
+    "Cr2CuO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cr-Cu-O.pkl"
+  },
+  "CrCuO2": {
+   "formula": "CrCuO2",
+   "raw_formulas": [
+    "CrCuO2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cr-Cu-O.pkl"
+  },
+  "Cr4.5Fe7.5O18": {
+   "formula": "Cr4.5Fe7.5O18",
+   "raw_formulas": [
+    "Cr4.5Fe7.5O18"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "CrFe2O5",
+    "l1": 0.05
+   }
+  },
+  "Cr0.12Ga7.88O12": {
+   "formula": "Cr0.12Ga7.88O12",
+   "raw_formulas": [
+    "Cr0.12Ga7.88O12"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "CrGaO4",
+    "l1": 0.4547
+   }
+  },
+  "K2CrO4": {
+   "formula": "K2CrO4",
+   "raw_formulas": [
+    "K2CrO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Cr-K-Nb-O-Sr.pkl"
+  },
+  "Fe2CuO4": {
+   "formula": "Fe2CuO4",
+   "raw_formulas": [
+    "Fe2CuO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cu-Fe-O.pkl"
+  },
+  "Cu16O14.144": {
+   "formula": "Cu16O14.144",
+   "raw_formulas": [
+    "Cu16O14.144"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Cu8O7",
+    "nearest": "Cu8O7",
+    "l1": 0.0051
+   }
+  },
+  "Ga16.008Cu7.992O32": {
+   "formula": "Ga16.008Cu7.992O32",
+   "raw_formulas": [
+    "Ga16.008Cu7.992O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Ga2CuO4",
+    "nearest": "Ga2CuO4",
+    "l1": 0.0003
+   }
+  },
+  "Cu4O3": {
+   "formula": "Cu4O3",
+   "raw_formulas": [
+    "Cu4O3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cu-O.pkl"
+  },
+  "GaFeO3": {
+   "formula": "GaFeO3",
+   "raw_formulas": [
+    "GaFeO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Fe-Ga-O.pkl"
+  },
+  "Fe11.88O18": {
+   "formula": "Fe11.88O18",
+   "raw_formulas": [
+    "Fe11.88O18"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 9,
+   "n_clean_records": 7,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe21O32",
+    "nearest": "Fe21O32",
+    "l1": 0.0027
+   }
+  },
+  "Fe22.416O32": {
+   "formula": "Fe22.416O32",
+   "raw_formulas": [
+    "Fe22.416O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe9O13",
+    "nearest": "Fe9O13",
+    "l1": 0.0057
+   }
+  },
+  "Li3.996Fe20.004O32": {
+   "formula": "Li3.996Fe20.004O32",
+   "raw_formulas": [
+    "Li3.996Fe20.004O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "LiFe5O8",
+    "nearest": "LiFe5O8",
+    "l1": 0.0001
+   }
+  },
+  "C": {
+   "formula": "C",
+   "raw_formulas": [
+    "C"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 3,
+   "n_clean_records": 3,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Si.pkl"
+  },
+  "Fe9.996O18": {
+   "formula": "Fe9.996O18",
+   "raw_formulas": [
+    "Fe9.996O18"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "FeO2",
+    "l1": 0.0474
+   }
+  },
+  "Fe10.68O18": {
+   "formula": "Fe10.68O18",
+   "raw_formulas": [
+    "Fe10.68O18"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Fe5O8",
+    "l1": 0.0245
+   }
+  },
+  "La2O3": {
+   "formula": "La2O3",
+   "raw_formulas": [
+    "La2O3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/La-O.pkl"
+  },
+  "LiGaO2": {
+   "formula": "LiGaO2",
+   "raw_formulas": [
+    "LiGaO2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Ga-Li-O.pkl"
+  },
+  "K3Ge7HO20": {
+   "formula": "K3Ge7HO20",
+   "raw_formulas": [
+    "K3Ge7HO20"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Ge-H-K-N-O-P.pkl"
+  },
+  "K2Ge4O9": {
+   "formula": "K2Ge4O9",
+   "raw_formulas": [
+    "K2Ge4O9"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Ge-K-O.pkl"
+  },
+  "Ge7(H2O11)2": {
+   "formula": "Ge7(H2O11)2",
+   "raw_formulas": [
+    "Ge7(H2O11)2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ge-H-Mg-O.pkl"
+  },
+  "MgCr2O4": {
+   "formula": "MgCr2O4",
+   "raw_formulas": [
+    "MgCr2O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cr-Mg-O.pkl"
+  },
+  "MnCr2O4": {
+   "formula": "MnCr2O4",
+   "raw_formulas": [
+    "MnCr2O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cr-Mn-O.pkl"
+  },
+  "Cr10.656Mo0.672O18": {
+   "formula": "Cr10.656Mo0.672O18",
+   "raw_formulas": [
+    "Cr10.656Mo0.672O18"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Cr14MoO24",
+    "nearest": "Cr14MoO24",
+    "l1": 0.0087
+   }
+  },
+  "Mg3.8Cu0.2O4": {
+   "formula": "Mg3.8Cu0.2O4",
+   "raw_formulas": [
+    "Mg3.8Cu0.2O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Mg9CuO10",
+    "l1": 0.05
+   }
+  },
+  "Mn2CuO4": {
+   "formula": "Mn2CuO4",
+   "raw_formulas": [
+    "Mn2CuO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cu-Mn-O.pkl"
+  },
+  "Mg(FeO2)2": {
+   "formula": "Mg(FeO2)2",
+   "raw_formulas": [
+    "Mg(FeO2)2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Fe-Mg-O.pkl"
+  },
+  "Mg3.988Fe0.012O4": {
+   "formula": "Mg3.988Fe0.012O4",
+   "raw_formulas": [
+    "Mg3.988Fe0.012O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Mg10FeO11",
+    "l1": 0.0879
+   }
+  },
+  "Mn11.84Fe20.16O48": {
+   "formula": "Mn11.84Fe20.16O48",
+   "raw_formulas": [
+    "Mn11.84Fe20.16O48"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 3,
+   "n_clean_records": 2,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Mn3Fe5O12",
+    "nearest": "Mn3Fe5O12",
+    "l1": 0.004
+   }
+  },
+  "Fe12.8O32": {
+   "formula": "Fe12.8O32",
+   "raw_formulas": [
+    "Fe12.8O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe2O5",
+    "nearest": "Fe2O5",
+    "l1": 0.0
+   }
+  },
+  "Fe0.9998O2": {
+   "formula": "Fe0.9998O2",
+   "raw_formulas": [
+    "Fe0.9998O2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "FeO2",
+    "nearest": "FeO2",
+    "l1": 0.0001
+   }
+  },
+  "Fe21.16O31.92": {
+   "formula": "Fe21.16O31.92",
+   "raw_formulas": [
+    "Fe21.16O31.92"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe2O3",
+    "nearest": "Fe2O3",
+    "l1": 0.0027
+   }
+  },
+  "Fe21.28": {
+   "formula": "Fe21.28",
+   "raw_formulas": [
+    "Fe21.28"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe",
+    "nearest": "Fe",
+    "l1": 0.0
+   }
+  },
+  "Mg12.4Fe12.8O32": {
+   "formula": "Mg12.4Fe12.8O32",
+   "raw_formulas": [
+    "Mg12.4Fe12.8O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Mg2Fe2O5",
+    "nearest": "Mg2Fe2O5",
+    "l1": 0.0109
+   }
+  },
+  "Mg3.96Fe0.04O4": {
+   "formula": "Mg3.96Fe0.04O4",
+   "raw_formulas": [
+    "Mg3.96Fe0.04O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Mg10FeO11",
+    "l1": 0.0809
+   }
+  },
+  "MnFeO3": {
+   "formula": "MnFeO3",
+   "raw_formulas": [
+    "MnFeO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Fe-Mn-O.pkl"
+  },
+  "MoO5": {
+   "formula": "MoO5",
+   "raw_formulas": [
+    "MoO5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-Mo-O.pkl"
+  },
+  "Mg(GaO2)2": {
+   "formula": "Mg(GaO2)2",
+   "raw_formulas": [
+    "Mg(GaO2)2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ga-Mg-O.pkl"
+  },
+  "Ga21.336O32": {
+   "formula": "Ga21.336O32",
+   "raw_formulas": [
+    "Ga21.336O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Ga2O3",
+    "nearest": "Ga2O3",
+    "l1": 0.0001
+   }
+  },
+  "Mn(GaO2)2": {
+   "formula": "Mn(GaO2)2",
+   "raw_formulas": [
+    "Mn(GaO2)2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": false,
+   "source": "no structure"
+  },
+  "Ga21.376O32": {
+   "formula": "Ga21.376O32",
+   "raw_formulas": [
+    "Ga21.376O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Ga2O3",
+    "nearest": "Ga2O3",
+    "l1": 0.001
+   }
+  },
+  "Ga2P3H12(NO4)3": {
+   "formula": "Ga2P3H12(NO4)3",
+   "raw_formulas": [
+    "Ga2P3H12(NO4)3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ga-H-N-O-P.pkl"
+  },
+  "Na7.834C4O12": {
+   "formula": "Na7.834C4O12",
+   "raw_formulas": [
+    "Na7.834C4O12"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Na2CO3",
+    "nearest": "Na2CO3",
+    "l1": 0.0093
+   }
+  },
+  "NbCrO4": {
+   "formula": "NbCrO4",
+   "raw_formulas": [
+    "NbCrO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cr-Nb-O.pkl"
+  },
+  "Cr2NiO4": {
+   "formula": "Cr2NiO4",
+   "raw_formulas": [
+    "Cr2NiO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cr-Ni-O.pkl"
+  },
+  "Ni15O16": {
+   "formula": "Ni15O16",
+   "raw_formulas": [
+    "Ni15O16"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 3,
+   "n_clean_records": 3,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ni-O.pkl"
+  },
+  "Ni1O0.97": {
+   "formula": "Ni1O0.97",
+   "raw_formulas": [
+    "Ni1O0.97"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "NiO",
+    "nearest": "NiO",
+    "l1": 0.0152
+   }
+  },
+  "CrPb2O5": {
+   "formula": "CrPb2O5",
+   "raw_formulas": [
+    "CrPb2O5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cr-O-Pb.pkl"
+  },
+  "CrPbO4": {
+   "formula": "CrPbO4",
+   "raw_formulas": [
+    "CrPbO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cr-O-Pb.pkl"
+  },
+  "Nb2CuO6": {
+   "formula": "Nb2CuO6",
+   "raw_formulas": [
+    "Nb2CuO6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cu-Nb-O.pkl"
+  },
+  "Fe23.176O32": {
+   "formula": "Fe23.176O32",
+   "raw_formulas": [
+    "Fe23.176O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe23O32",
+    "nearest": "Fe23O32",
+    "l1": 0.0037
+   }
+  },
+  "Fe22.484O32": {
+   "formula": "Fe22.484O32",
+   "raw_formulas": [
+    "Fe22.484O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe9O13",
+    "nearest": "Fe9O13",
+    "l1": 0.0072
+   }
+  },
+  "Fe11.928O18": {
+   "formula": "Fe11.928O18",
+   "raw_formulas": [
+    "Fe11.928O18"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe2O3",
+    "nearest": "Fe2O3",
+    "l1": 0.0029
+   }
+  },
+  "Nb2.06Fe1.9O8": {
+   "formula": "Nb2.06Fe1.9O8",
+   "raw_formulas": [
+    "Nb2.06Fe1.9O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "NbFeO4",
+    "nearest": "NbFeO4",
+    "l1": 0.0156
+   }
+  },
+  "Fe13.6Ni11.44O32": {
+   "formula": "Fe13.6Ni11.44O32",
+   "raw_formulas": [
+    "Fe13.6Ni11.44O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe14Ni11O32",
+    "nearest": "Fe14Ni11O32",
+    "l1": 0.0152
+   }
+  },
+  "Fe11.7444O18": {
+   "formula": "Fe11.7444O18",
+   "raw_formulas": [
+    "Fe11.7444O18"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe21O32",
+    "nearest": "Fe21O32",
+    "l1": 0.0028
+   }
+  },
+  "Fe9Pb9O22.5": {
+   "formula": "Fe9Pb9O22.5",
+   "raw_formulas": [
+    "Fe9Pb9O22.5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "FePbO3",
+    "l1": 0.0889
+   }
+  },
+  "Ge3Pb5O11": {
+   "formula": "Ge3Pb5O11",
+   "raw_formulas": [
+    "Ge3Pb5O11"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ge-O-Pb.pkl"
+  },
+  "GePb3O5": {
+   "formula": "GePb3O5",
+   "raw_formulas": [
+    "GePb3O5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ge-O-Pb.pkl"
+  },
+  "Co23.04O32": {
+   "formula": "Co23.04O32",
+   "raw_formulas": [
+    "Co23.04O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Co23O32",
+    "nearest": "Co23O32",
+    "l1": 0.0008
+   }
+  },
+  "Ti3.8Co0.2O8": {
+   "formula": "Ti3.8Co0.2O8",
+   "raw_formulas": [
+    "Ti3.8Co0.2O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Ti6Co3O16",
+    "l1": 0.2067
+   }
+  },
+  "SrCrO4": {
+   "formula": "SrCrO4",
+   "raw_formulas": [
+    "SrCrO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cr-O-Sr.pkl"
+  },
+  "Ti1.44Cr10.56O18": {
+   "formula": "Ti1.44Cr10.56O18",
+   "raw_formulas": [
+    "Ti1.44Cr10.56O18"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "TiCr7O12",
+    "nearest": "TiCr7O12",
+    "l1": 0.004
+   }
+  },
+  "Ti9O17": {
+   "formula": "Ti9O17",
+   "raw_formulas": [
+    "Ti9O17"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Ti.pkl"
+  },
+  "V4Cr0.22O10.32": {
+   "formula": "V4Cr0.22O10.32",
+   "raw_formulas": [
+    "V4Cr0.22O10.32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "V16CrO41",
+    "nearest": "V16CrO41",
+    "l1": 0.0057
+   }
+  },
+  "V4Cr0.26O10.39": {
+   "formula": "V4Cr0.26O10.39",
+   "raw_formulas": [
+    "V4Cr0.26O10.39"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "V16CrO41",
+    "nearest": "V16CrO41",
+    "l1": 0.0056
+   }
+  },
+  "V3.6Cr8.4O18": {
+   "formula": "V3.6Cr8.4O18",
+   "raw_formulas": [
+    "V3.6Cr8.4O18"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "VCr2O4",
+    "l1": 0.0571
+   }
+  },
+  "Sn1.48O4": {
+   "formula": "Sn1.48O4",
+   "raw_formulas": [
+    "Sn1.48O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Sn3O8",
+    "nearest": "Sn3O8",
+    "l1": 0.0053
+   }
+  },
+  "Sr2CuO3": {
+   "formula": "Sr2CuO3",
+   "raw_formulas": [
+    "Sr2CuO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cu-O-Sr.pkl"
+  },
+  "V2Cu2O7": {
+   "formula": "V2Cu2O7",
+   "raw_formulas": [
+    "V2Cu2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cu-O-V.pkl"
+  },
+  "V3O7": {
+   "formula": "V3O7",
+   "raw_formulas": [
+    "V3O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-V.pkl"
+  },
+  "Fe23.12O32": {
+   "formula": "Fe23.12O32",
+   "raw_formulas": [
+    "Fe23.12O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Fe23O32",
+    "nearest": "Fe23O32",
+    "l1": 0.0025
+   }
+  },
+  "Fe11.4Sn0.6O18": {
+   "formula": "Fe11.4Sn0.6O18",
+   "raw_formulas": [
+    "Fe11.4Sn0.6O18"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Fe13(SnO10)2",
+    "l1": 0.0743
+   }
+  },
+  "Sr8Fe8O23": {
+   "formula": "Sr8Fe8O23",
+   "raw_formulas": [
+    "Sr8Fe8O23"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Fe-O-Sr.pkl"
+  },
+  "Ti4.32Fe7.68O20": {
+   "formula": "Ti4.32Fe7.68O20",
+   "raw_formulas": [
+    "Ti4.32Fe7.68O20"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "TiFe2O5",
+    "l1": 0.02
+   }
+  },
+  "VFeO4": {
+   "formula": "VFeO4",
+   "raw_formulas": [
+    "VFeO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Fe-O-V.pkl"
+  },
+  "Sr3Fe2O7": {
+   "formula": "Sr3Fe2O7",
+   "raw_formulas": [
+    "Sr3Fe2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Fe-O-Sr.pkl"
+  },
+  "Ti3.968Fe8.032O20": {
+   "formula": "Ti3.968Fe8.032O20",
+   "raw_formulas": [
+    "Ti3.968Fe8.032O20"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "TiFe2O5",
+    "nearest": "TiFe2O5",
+    "l1": 0.002
+   }
+  },
+  "Sr(GaO2)2": {
+   "formula": "Sr(GaO2)2",
+   "raw_formulas": [
+    "Sr(GaO2)2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Ga-O-Sr.pkl"
+  },
+  "SrO": {
+   "formula": "SrO",
+   "raw_formulas": [
+    "SrO"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Al-O-Sr.pkl"
+  },
+  "Sr2GeO4": {
+   "formula": "Sr2GeO4",
+   "raw_formulas": [
+    "Sr2GeO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Ge-O-Sr.pkl"
+  },
+  "YCrO3": {
+   "formula": "YCrO3",
+   "raw_formulas": [
+    "YCrO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cr-O-Y.pkl"
+  },
+  "ZnCr2O4": {
+   "formula": "ZnCr2O4",
+   "raw_formulas": [
+    "ZnCr2O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cr-O-Zn.pkl"
+  },
+  "Zn1.84Cr0.16O2": {
+   "formula": "Zn1.84Cr0.16O2",
+   "raw_formulas": [
+    "Zn1.84Cr0.16O2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "ZnCrO2",
+    "l1": 0.42
+   }
+  },
+  "CuWO4": {
+   "formula": "CuWO4",
+   "raw_formulas": [
+    "CuWO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cu-O-W.pkl"
+  },
+  "Cu7(W3O19)4": {
+   "formula": "Cu7(W3O19)4",
+   "raw_formulas": [
+    "Cu7(W3O19)4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": false,
+   "source": "no structure"
+  },
+  "Cu2WO4": {
+   "formula": "Cu2WO4",
+   "raw_formulas": [
+    "Cu2WO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cu-O-W.pkl"
+  },
+  "WO2": {
+   "formula": "WO2",
+   "raw_formulas": [
+    "WO2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-O-W.pkl"
+  },
+  "Y2Cu2O5": {
+   "formula": "Y2Cu2O5",
+   "raw_formulas": [
+    "Y2Cu2O5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Cu-O-Y.pkl"
+  },
+  "FeWO4": {
+   "formula": "FeWO4",
+   "raw_formulas": [
+    "FeWO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Fe-O-W.pkl"
+  },
+  "YFeO3": {
+   "formula": "YFeO3",
+   "raw_formulas": [
+    "YFeO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 3,
+   "n_clean_records": 2,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Fe-O-Y.pkl"
+  },
+  "Zn(FeO2)2": {
+   "formula": "Zn(FeO2)2",
+   "raw_formulas": [
+    "Zn(FeO2)2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Fe-O-Zn.pkl"
+  },
+  "Zn1.99Fe0.01O2": {
+   "formula": "Zn1.99Fe0.01O2",
+   "raw_formulas": [
+    "Zn1.99Fe0.01O2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "ZnFeO2",
+    "l1": 0.495
+   }
+  },
+  "Fe2WO6": {
+   "formula": "Fe2WO6",
+   "raw_formulas": [
+    "Fe2WO6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Fe-O-W.pkl"
+  },
+  "Zn1.9Fe0.1O2": {
+   "formula": "Zn1.9Fe0.1O2",
+   "raw_formulas": [
+    "Zn1.9Fe0.1O2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "ZnFeO2",
+    "l1": 0.45
+   }
+  },
+  "Zn(GaO2)2": {
+   "formula": "Zn(GaO2)2",
+   "raw_formulas": [
+    "Zn(GaO2)2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ga-O-Zn.pkl"
+  },
+  "Zn2GeO4": {
+   "formula": "Zn2GeO4",
+   "raw_formulas": [
+    "Zn2GeO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ge-O-Zn.pkl"
+  },
+  "KMnO4": {
+   "formula": "KMnO4",
+   "raw_formulas": [
+    "KMnO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-K-Mn-O.pkl"
+  },
+  "K0.5Mn2O4.8": {
+   "formula": "K0.5Mn2O4.8",
+   "raw_formulas": [
+    "K0.5Mn2O4.8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "KMn6O12",
+    "l1": 0.0836
+   }
+  },
+  "K0.46Mn2O5.552": {
+   "formula": "K0.46Mn2O5.552",
+   "raw_formulas": [
+    "K0.46Mn2O5.552"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "KMn6O12",
+    "l1": 0.1323
+   }
+  },
+  "K0.81Mn3O7.62": {
+   "formula": "K0.81Mn3O7.62",
+   "raw_formulas": [
+    "K0.81Mn3O7.62"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "KMn4O8",
+    "l1": 0.1026
+   }
+  },
+  "K2Mo2O7": {
+   "formula": "K2Mo2O7",
+   "raw_formulas": [
+    "K2Mo2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/K-Mo-O.pkl"
+  },
+  "K2Mo3O10": {
+   "formula": "K2Mo3O10",
+   "raw_formulas": [
+    "K2Mo3O10"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/K-Mo-O.pkl"
+  },
+  "KH7(C2O5)2": {
+   "formula": "KH7(C2O5)2",
+   "raw_formulas": [
+    "KH7(C2O5)2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": false,
+   "source": "no structure"
+  },
+  "K4C2O5.99976": {
+   "formula": "K4C2O5.99976",
+   "raw_formulas": [
+    "K4C2O5.99976"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "K2CO3",
+    "nearest": "K2CO3",
+    "l1": 0.0
+   }
+  },
+  "K2.836P4H12.56N1.14O16": {
+   "formula": "K2.836P4H12.56N1.14O16",
+   "raw_formulas": [
+    "K2.836P4H12.56N1.14O16"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "KPH3NO3",
+    "l1": 0.2301
+   }
+  },
+  "K3.76P4N0.24O16": {
+   "formula": "K3.76P4N0.24O16",
+   "raw_formulas": [
+    "K3.76P4N0.24O16"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "K2P3NO12",
+    "l1": 0.0911
+   }
+  },
+  "Li10.66656Mn13.33344O32": {
+   "formula": "Li10.66656Mn13.33344O32",
+   "raw_formulas": [
+    "Li10.66656Mn13.33344O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Li4Mn5O12",
+    "nearest": "Li4Mn5O12",
+    "l1": 0.0
+   }
+  },
+  "LiMn2O4": {
+   "formula": "LiMn2O4",
+   "raw_formulas": [
+    "LiMn2O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Li-Mn-O.pkl"
+  },
+  "Li7.008Mn4.38O12": {
+   "formula": "Li7.008Mn4.38O12",
+   "raw_formulas": [
+    "Li7.008Mn4.38O12"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Li3Mn2O5",
+    "l1": 0.0262
+   }
+  },
+  "Li4Mo5O17": {
+   "formula": "Li4Mo5O17",
+   "raw_formulas": [
+    "Li4Mo5O17"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Li-Mo-O.pkl"
+  },
+  "Li2MoO4": {
+   "formula": "Li2MoO4",
+   "raw_formulas": [
+    "Li2MoO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Li-Mo-O.pkl"
+  },
+  "LiPO3": {
+   "formula": "LiPO3",
+   "raw_formulas": [
+    "LiPO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Li-O-P.pkl"
+  },
+  "Ni1.875O2": {
+   "formula": "Ni1.875O2",
+   "raw_formulas": [
+    "Ni1.875O2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Ni15O16",
+    "nearest": "Ni15O16",
+    "l1": 0.0
+   }
+  },
+  "Na7.786C4O12": {
+   "formula": "Na7.786C4O12",
+   "raw_formulas": [
+    "Na7.786C4O12"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Na2CO3",
+    "nearest": "Na2CO3",
+    "l1": 0.012
+   }
+  },
+  "NbInO4": {
+   "formula": "NbInO4",
+   "raw_formulas": [
+    "NbInO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/In-Nb-O.pkl"
+  },
+  "PbO2": {
+   "formula": "PbO2",
+   "raw_formulas": [
+    "PbO2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-O-Pb.pkl"
+  },
+  "KNbO3": {
+   "formula": "KNbO3",
+   "raw_formulas": [
+    "KNbO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-K-Nb-O.pkl"
+  },
+  "Ni31.84O32": {
+   "formula": "Ni31.84O32",
+   "raw_formulas": [
+    "Ni31.84O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "NiO",
+    "nearest": "NiO",
+    "l1": 0.0025
+   }
+  },
+  "Na2PHO3": {
+   "formula": "Na2PHO3",
+   "raw_formulas": [
+    "Na2PHO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/H-Na-O-P.pkl"
+  },
+  "K2.02350495P6Pb7.97649505O24": {
+   "formula": "K2.02350495P6Pb7.97649505O24",
+   "raw_formulas": [
+    "K2.02350495P6Pb7.97649505O24"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "K2P4PbO12",
+    "l1": 0.2936
+   }
+  },
+  "KPb2C2O7": {
+   "formula": "KPb2C2O7",
+   "raw_formulas": [
+    "KPb2C2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": false,
+   "source": "no structure"
+  },
+  "Li11.52P4N0.56O14.92": {
+   "formula": "Li11.52P4N0.56O14.92",
+   "raw_formulas": [
+    "Li11.52P4N0.56O14.92"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Li2PNO2",
+    "l1": 0.3725
+   }
+  },
+  "NaLiCO3": {
+   "formula": "NaLiCO3",
+   "raw_formulas": [
+    "NaLiCO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Li-Na-O.pkl"
+  },
+  "Na2H2CO4": {
+   "formula": "Na2H2CO4",
+   "raw_formulas": [
+    "Na2H2CO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-H-Na-O.pkl"
+  },
+  "Hf3.836Si0.164O8": {
+   "formula": "Hf3.836Si0.164O8",
+   "raw_formulas": [
+    "Hf3.836Si0.164O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "HfSiO4",
+    "l1": 0.306
+   }
+  },
+  "Sr4Hf4O11.84": {
+   "formula": "Sr4Hf4O11.84",
+   "raw_formulas": [
+    "Sr4Hf4O11.84"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "SrHfO3",
+    "nearest": "SrHfO3",
+    "l1": 0.0065
+   }
+  },
+  "SrIn2O4": {
+   "formula": "SrIn2O4",
+   "raw_formulas": [
+    "SrIn2O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/In-O-Sr.pkl"
+  },
+  "TiIn2O5": {
+   "formula": "TiIn2O5",
+   "raw_formulas": [
+    "TiIn2O5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/In-O-Ti.pkl"
+  },
+  "VInO4": {
+   "formula": "VInO4",
+   "raw_formulas": [
+    "VInO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/In-O-V.pkl"
+  },
+  "KVO3": {
+   "formula": "KVO3",
+   "raw_formulas": [
+    "KVO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-K-O-V.pkl"
+  },
+  "LiV3O8": {
+   "formula": "LiV3O8",
+   "raw_formulas": [
+    "LiV3O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Li-O-V.pkl"
+  },
+  "Li2.332V12O29.96": {
+   "formula": "Li2.332V12O29.96",
+   "raw_formulas": [
+    "Li2.332V12O29.96"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "LiV6O15",
+    "nearest": "LiV6O15",
+    "l1": 0.0144
+   }
+  },
+  "LiVO3": {
+   "formula": "LiVO3",
+   "raw_formulas": [
+    "LiVO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Li-O-V.pkl"
+  },
+  "Zr3.728O8": {
+   "formula": "Zr3.728O8",
+   "raw_formulas": [
+    "Zr3.728O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Zr19O40",
+    "nearest": "Zr19O40",
+    "l1": 0.0083
+   }
+  },
+  "In2(WO4)3": {
+   "formula": "In2(WO4)3",
+   "raw_formulas": [
+    "In2(WO4)3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/In-O-W.pkl"
+  },
+  "In6WO12": {
+   "formula": "In6WO12",
+   "raw_formulas": [
+    "In6WO12"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/In-O-W.pkl"
+  },
+  "Zn14.9994In6.0006O24": {
+   "formula": "Zn14.9994In6.0006O24",
+   "raw_formulas": [
+    "Zn14.9994In6.0006O24"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Zn4In2O7",
+    "l1": 0.0513
+   }
+  },
+  "Zn1.97O2": {
+   "formula": "Zn1.97O2",
+   "raw_formulas": [
+    "Zn1.97O2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 3,
+   "n_clean_records": 2,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "ZnO",
+    "nearest": "ZnO",
+    "l1": 0.0076
+   }
+  },
+  "K2W2O7": {
+   "formula": "K2W2O7",
+   "raw_formulas": [
+    "K2W2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-K-O-W.pkl"
+  },
+  "La0.8Y31.2O48": {
+   "formula": "La0.8Y31.2O48",
+   "raw_formulas": [
+    "La0.8Y31.2O48"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "LaYO3",
+    "l1": 0.38
+   }
+  },
+  "Li2WO4": {
+   "formula": "Li2WO4",
+   "raw_formulas": [
+    "Li2WO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Al-Li-O-W.pkl"
+  },
+  "MgNb2O6": {
+   "formula": "MgNb2O6",
+   "raw_formulas": [
+    "MgNb2O6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mg-Nb-O.pkl"
+  },
+  "Mg4Nb2O9": {
+   "formula": "Mg4Nb2O9",
+   "raw_formulas": [
+    "Mg4Nb2O9"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mg-Nb-O.pkl"
+  },
+  "Mg": {
+   "formula": "Mg",
+   "raw_formulas": [
+    "Mg"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-Mg.pkl"
+  },
+  "Ni0.98O1": {
+   "formula": "Ni0.98O1",
+   "raw_formulas": [
+    "Ni0.98O1"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "NiO",
+    "nearest": "NiO",
+    "l1": 0.0101
+   }
+  },
+  "Mn3.776O4": {
+   "formula": "Mn3.776O4",
+   "raw_formulas": [
+    "Mn3.776O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "MnO",
+    "l1": 0.0288
+   }
+  },
+  "Na0.364Mn1O2.544": {
+   "formula": "Na0.364Mn1O2.544",
+   "raw_formulas": [
+    "Na0.364Mn1O2.544"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "NaMn3O6",
+    "l1": 0.1019
+   }
+  },
+  "Na1.4Mn2O4": {
+   "formula": "Na1.4Mn2O4",
+   "raw_formulas": [
+    "Na1.4Mn2O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Na5Mn7O15",
+    "l1": 0.03
+   }
+  },
+  "MnNb2O6": {
+   "formula": "MnNb2O6",
+   "raw_formulas": [
+    "MnNb2O6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-Nb-O.pkl"
+  },
+  "Mn8.0004Ni3.9996O16": {
+   "formula": "Mn8.0004Ni3.9996O16",
+   "raw_formulas": [
+    "Mn8.0004Ni3.9996O16"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Mn2NiO4",
+    "nearest": "Mn2NiO4",
+    "l1": 0.0
+   }
+  },
+  "Na2Mn3O7": {
+   "formula": "Na2Mn3O7",
+   "raw_formulas": [
+    "Na2Mn3O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-Na-O.pkl"
+  },
+  "N2O5": {
+   "formula": "N2O5",
+   "raw_formulas": [
+    "N2O5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Al-N-O.pkl"
+  },
+  "Na0.58Mn2O5.3812": {
+   "formula": "Na0.58Mn2O5.3812",
+   "raw_formulas": [
+    "Na0.58Mn2O5.3812"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "NaMn4O8",
+    "l1": 0.1211
+   }
+  },
+  "Na1.122Mn1.8O4": {
+   "formula": "Na1.122Mn1.8O4",
+   "raw_formulas": [
+    "Na1.122Mn1.8O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Na7Mn11O24",
+    "nearest": "Na7Mn11O24",
+    "l1": 0.0129
+   }
+  },
+  "Mn0.8Ni30.4O32": {
+   "formula": "Mn0.8Ni30.4O32",
+   "raw_formulas": [
+    "Mn0.8Ni30.4O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Mn(Ni9O10)2",
+    "l1": 0.0389
+   }
+  },
+  "Mn0.24Ni3.76O4": {
+   "formula": "Mn0.24Ni3.76O4",
+   "raw_formulas": [
+    "Mn0.24Ni3.76O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Mn(Ni9O10)2",
+    "l1": 0.0256
+   }
+  },
+  "Mn0.08Ni3.92O4": {
+   "formula": "Mn0.08Ni3.92O4",
+   "raw_formulas": [
+    "Mn0.08Ni3.92O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Mn(Ni9O10)2",
+    "l1": 0.0569
+   }
+  },
+  "Mn8Pb1.072O16": {
+   "formula": "Mn8Pb1.072O16",
+   "raw_formulas": [
+    "Mn8Pb1.072O16"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Mn8PbO16",
+    "nearest": "Mn8PbO16",
+    "l1": 0.0055
+   }
+  },
+  "Na2Mo2O7": {
+   "formula": "Na2Mo2O7",
+   "raw_formulas": [
+    "Na2Mo2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mo-Na-O.pkl"
+  },
+  "Mo4.238Pb3.762O16": {
+   "formula": "Mo4.238Pb3.762O16",
+   "raw_formulas": [
+    "Mo4.238Pb3.762O16"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "MoPbO4",
+    "nearest": "MoPbO4",
+    "l1": 0.0198
+   }
+  },
+  "MoPb2O5": {
+   "formula": "MoPb2O5",
+   "raw_formulas": [
+    "MoPb2O5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mo-O-Pb.pkl"
+  },
+  "P2Pb3O8": {
+   "formula": "P2Pb3O8",
+   "raw_formulas": [
+    "P2Pb3O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-P-Pb.pkl"
+  },
+  "P3Pb5O13": {
+   "formula": "P3Pb5O13",
+   "raw_formulas": [
+    "P3Pb5O13"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-P-Pb.pkl"
+  },
+  "Na3PO4": {
+   "formula": "Na3PO4",
+   "raw_formulas": [
+    "Na3PO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Na-O-P.pkl"
+  },
+  "Mg2SiO4": {
+   "formula": "Mg2SiO4",
+   "raw_formulas": [
+    "Mg2SiO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mg-O-Si.pkl"
+  },
+  "MgTiO3": {
+   "formula": "MgTiO3",
+   "raw_formulas": [
+    "MgTiO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mg-O-Ti.pkl"
+  },
+  "Mg2V2O7": {
+   "formula": "Mg2V2O7",
+   "raw_formulas": [
+    "Mg2V2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mg-O-V.pkl"
+  },
+  "MgV2O6": {
+   "formula": "MgV2O6",
+   "raw_formulas": [
+    "MgV2O6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mg-O-V.pkl"
+  },
+  "TiMnO3": {
+   "formula": "TiMnO3",
+   "raw_formulas": [
+    "TiMnO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-O-Ti.pkl"
+  },
+  "Ti1.872O4": {
+   "formula": "Ti1.872O4",
+   "raw_formulas": [
+    "Ti1.872O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "TiO2",
+    "l1": 0.0291
+   }
+  },
+  "Mn2V2O7": {
+   "formula": "Mn2V2O7",
+   "raw_formulas": [
+    "Mn2V2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-O-V.pkl"
+  },
+  "MnV2O6": {
+   "formula": "MnV2O6",
+   "raw_formulas": [
+    "MnV2O6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-O-V.pkl"
+  },
+  "SrMnO3": {
+   "formula": "SrMnO3",
+   "raw_formulas": [
+    "SrMnO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-O-Sr.pkl"
+  },
+  "Ti3.632O8": {
+   "formula": "Ti3.632O8",
+   "raw_formulas": [
+    "Ti3.632O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Ti3O7",
+    "l1": 0.0245
+   }
+  },
+  "Mn2.002V3.998O12": {
+   "formula": "Mn2.002V3.998O12",
+   "raw_formulas": [
+    "Mn2.002V3.998O12"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "MnV2O6",
+    "nearest": "MnV2O6",
+    "l1": 0.0002
+   }
+  },
+  "Ti2.116O8": {
+   "formula": "Ti2.116O8",
+   "raw_formulas": [
+    "Ti2.116O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Ti2O7",
+    "l1": 0.0261
+   }
+  },
+  "Ti3.548O7.872": {
+   "formula": "Ti3.548O7.872",
+   "raw_formulas": [
+    "Ti3.548O7.872"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Ti3O7",
+    "l1": 0.0214
+   }
+  },
+  "Sn1.14O4": {
+   "formula": "Sn1.14O4",
+   "raw_formulas": [
+    "Sn1.14O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "Sn3O8",
+    "l1": 0.1019
+   }
+  },
+  "Ti3.136O8": {
+   "formula": "Ti3.136O8",
+   "raw_formulas": [
+    "Ti3.136O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Ti3O8",
+    "nearest": "Ti3O8",
+    "l1": 0.0178
+   }
+  },
+  "Ti3O5": {
+   "formula": "Ti3O5",
+   "raw_formulas": [
+    "Ti3O5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Ti.pkl"
+  },
+  "V0.72Mo5.28O17.64": {
+   "formula": "V0.72Mo5.28O17.64",
+   "raw_formulas": [
+    "V0.72Mo5.28O17.64"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "VMoO5",
+    "l1": 0.2248
+   }
+  },
+  "V3.84Mo0.16O10": {
+   "formula": "V3.84Mo0.16O10",
+   "raw_formulas": [
+    "V3.84Mo0.16O10"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "V2MoO8",
+    "l1": 0.1849
+   }
+  },
+  "SbPO4": {
+   "formula": "SbPO4",
+   "raw_formulas": [
+    "SbPO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ge-O-P-Sb.pkl"
+  },
+  "Sr2P2O7": {
+   "formula": "Sr2P2O7",
+   "raw_formulas": [
+    "Sr2P2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Fe-O-P-Sr.pkl"
+  },
+  "MgWO4": {
+   "formula": "MgWO4",
+   "raw_formulas": [
+    "MgWO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mg-O-W.pkl"
+  },
+  "Mg3ZnO4": {
+   "formula": "Mg3ZnO4",
+   "raw_formulas": [
+    "Mg3ZnO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mg-O-Zn.pkl"
+  },
+  "MnWO4": {
+   "formula": "MnWO4",
+   "raw_formulas": [
+    "MnWO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 2,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-O-W.pkl"
+  },
+  "Y6Mn5.97108O18": {
+   "formula": "Y6Mn5.97108O18",
+   "raw_formulas": [
+    "Y6Mn5.97108O18"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "YMnO3",
+    "nearest": "YMnO3",
+    "l1": 0.0015
+   }
+  },
+  "Mn11.0259481Zn0.9740519O16": {
+   "formula": "Mn11.0259481Zn0.9740519O16",
+   "raw_formulas": [
+    "Mn11.0259481Zn0.9740519O16"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Mn11ZnO16",
+    "nearest": "Mn11ZnO16",
+    "l1": 0.0019
+   }
+  },
+  "Mn2ZnO4": {
+   "formula": "Mn2ZnO4",
+   "raw_formulas": [
+    "Mn2ZnO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-O-Zn.pkl"
+  },
+  "Mn3Zn2O8": {
+   "formula": "Mn3Zn2O8",
+   "raw_formulas": [
+    "Mn3Zn2O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-O-Zn.pkl"
+  },
+  "Mn3ZnO7": {
+   "formula": "Mn3ZnO7",
+   "raw_formulas": [
+    "Mn3ZnO7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-O-Zn.pkl"
+  },
+  "YMn2O5": {
+   "formula": "YMn2O5",
+   "raw_formulas": [
+    "YMn2O5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mn-O-Y.pkl"
+  },
+  "Y6Mn6O17.704": {
+   "formula": "Y6Mn6O17.704",
+   "raw_formulas": [
+    "Y6Mn6O17.704"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "YMnO3",
+    "nearest": "YMnO3",
+    "l1": 0.008
+   }
+  },
+  "ZnMoO4": {
+   "formula": "ZnMoO4",
+   "raw_formulas": [
+    "ZnMoO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Mo-O-Zn.pkl"
+  },
+  "W10O29": {
+   "formula": "W10O29",
+   "raw_formulas": [
+    "W10O29"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-O-W.pkl"
+  },
+  "ZnPH4NO4": {
+   "formula": "ZnPH4NO4",
+   "raw_formulas": [
+    "ZnPH4NO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/H-N-O-P-Zn.pkl"
+  },
+  "Zn3(PO4)2": {
+   "formula": "Zn3(PO4)2",
+   "raw_formulas": [
+    "Zn3(PO4)2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-P-Zn.pkl"
+  },
+  "Zn2P2O7": {
+   "formula": "Zn2P2O7",
+   "raw_formulas": [
+    "Zn2P2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-P-Zn.pkl"
+  },
+  "Sb2O5": {
+   "formula": "Sb2O5",
+   "raw_formulas": [
+    "Sb2O5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ag-O-Sb.pkl"
+  },
+  "SbP2O7": {
+   "formula": "SbP2O7",
+   "raw_formulas": [
+    "SbP2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ge-O-P-Sb.pkl"
+  },
+  "Na3.999Sn2.001O6": {
+   "formula": "Na3.999Sn2.001O6",
+   "raw_formulas": [
+    "Na3.999Sn2.001O6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Na2SnO3",
+    "nearest": "Na2SnO3",
+    "l1": 0.0002
+   }
+  },
+  "NaVO3": {
+   "formula": "NaVO3",
+   "raw_formulas": [
+    "NaVO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Na-O-V.pkl"
+  },
+  "Na2.42V6O16": {
+   "formula": "Na2.42V6O16",
+   "raw_formulas": [
+    "Na2.42V6O16"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Na5V12O32",
+    "nearest": "Na5V12O32",
+    "l1": 0.0059
+   }
+  },
+  "Nb3Sb3O13": {
+   "formula": "Nb3Sb3O13",
+   "raw_formulas": [
+    "Nb3Sb3O13"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Nb-O-Sb.pkl"
+  },
+  "Nb22.0004O54": {
+   "formula": "Nb22.0004O54",
+   "raw_formulas": [
+    "Nb22.0004O54"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Nb12O29",
+    "nearest": "Nb12O29",
+    "l1": 0.0064
+   }
+  },
+  "Sr5Nb4O15": {
+   "formula": "Sr5Nb4O15",
+   "raw_formulas": [
+    "Sr5Nb4O15"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Nb-O-Sr.pkl"
+  },
+  "Sr2Nb2O7": {
+   "formula": "Sr2Nb2O7",
+   "raw_formulas": [
+    "Sr2Nb2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Nb-O-Sr.pkl"
+  },
+  "Nb9VO25": {
+   "formula": "Nb9VO25",
+   "raw_formulas": [
+    "Nb9VO25"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Nb-O-V.pkl"
+  },
+  "Nb18V2O49.8": {
+   "formula": "Nb18V2O49.8",
+   "raw_formulas": [
+    "Nb18V2O49.8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Nb9VO25",
+    "nearest": "Nb9VO25",
+    "l1": 0.0016
+   }
+  },
+  "Nb5VO15": {
+   "formula": "Nb5VO15",
+   "raw_formulas": [
+    "Nb5VO15"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": false,
+   "source": "no structure"
+  },
+  "Sr4(NiO3)3": {
+   "formula": "Sr4(NiO3)3",
+   "raw_formulas": [
+    "Sr4(NiO3)3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-Ni-O-Sr.pkl"
+  },
+  "TiNiO3": {
+   "formula": "TiNiO3",
+   "raw_formulas": [
+    "TiNiO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ni-O-Ti.pkl"
+  },
+  "V2Ni2O7": {
+   "formula": "V2Ni2O7",
+   "raw_formulas": [
+    "V2Ni2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ni-O-V.pkl"
+  },
+  "V2Ni3O8": {
+   "formula": "V2Ni3O8",
+   "raw_formulas": [
+    "V2Ni3O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ni-O-V.pkl"
+  },
+  "Si(PbO2)2": {
+   "formula": "Si(PbO2)2",
+   "raw_formulas": [
+    "Si(PbO2)2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Pb-Si.pkl"
+  },
+  "SiPbO3": {
+   "formula": "SiPbO3",
+   "raw_formulas": [
+    "SiPbO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Pb-Si.pkl"
+  },
+  "Sn1.8O4": {
+   "formula": "Sn1.8O4",
+   "raw_formulas": [
+    "Sn1.8O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "SnO2",
+    "l1": 0.046
+   }
+  },
+  "TiPbO3": {
+   "formula": "TiPbO3",
+   "raw_formulas": [
+    "TiPbO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Pb-Ti.pkl"
+  },
+  "V2Pb2O7": {
+   "formula": "V2Pb2O7",
+   "raw_formulas": [
+    "V2Pb2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 2,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Pb-V.pkl"
+  },
+  "Zn4P4H15N3O17": {
+   "formula": "Zn4P4H15N3O17",
+   "raw_formulas": [
+    "Zn4P4H15N3O17"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": false,
+   "source": "no structure"
+  },
+  "Na2W2O7": {
+   "formula": "Na2W2O7",
+   "raw_formulas": [
+    "Na2W2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Na-O-W.pkl"
+  },
+  "NaWO3": {
+   "formula": "NaWO3",
+   "raw_formulas": [
+    "NaWO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Na-O-W.pkl"
+  },
+  "Nb13.5W20.5O94": {
+   "formula": "Nb13.5W20.5O94",
+   "raw_formulas": [
+    "Nb13.5W20.5O94"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "NbWO7",
+    "l1": 0.0981
+   }
+  },
+  "Nb8W9O47": {
+   "formula": "Nb8W9O47",
+   "raw_formulas": [
+    "Nb8W9O47"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": false,
+   "source": "no structure"
+  },
+  "Y3NbO7": {
+   "formula": "Y3NbO7",
+   "raw_formulas": [
+    "Y3NbO7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Nb-O-Y.pkl"
+  },
+  "Nb2ZnO6": {
+   "formula": "Nb2ZnO6",
+   "raw_formulas": [
+    "Nb2ZnO6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Nb-O-Zn.pkl"
+  },
+  "Nb2Zn3O8": {
+   "formula": "Nb2Zn3O8",
+   "raw_formulas": [
+    "Nb2Zn3O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Nb-O-Zn.pkl"
+  },
+  "NiWO4": {
+   "formula": "NiWO4",
+   "raw_formulas": [
+    "NiWO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Ni-O-W.pkl"
+  },
+  "Pb3.94W3.98O16": {
+   "formula": "Pb3.94W3.98O16",
+   "raw_formulas": [
+    "Pb3.94W3.98O16"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "PbWO4",
+    "nearest": "PbWO4",
+    "l1": 0.0045
+   }
+  },
+  "Pb3WO6": {
+   "formula": "Pb3WO6",
+   "raw_formulas": [
+    "Pb3WO6"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Pb-W.pkl"
+  },
+  "Pb2WO5": {
+   "formula": "Pb2WO5",
+   "raw_formulas": [
+    "Pb2WO5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Pb-W.pkl"
+  },
+  "Zn2SiO4": {
+   "formula": "Zn2SiO4",
+   "raw_formulas": [
+    "Zn2SiO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Si-Zn.pkl"
+  },
+  "Zn16.32Sn7.68O32": {
+   "formula": "Zn16.32Sn7.68O32",
+   "raw_formulas": [
+    "Zn16.32Sn7.68O32"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Zn2SnO4",
+    "nearest": "Zn2SnO4",
+    "l1": 0.0114
+   }
+  },
+  "SrWO4": {
+   "formula": "SrWO4",
+   "raw_formulas": [
+    "SrWO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-O-Sr-W.pkl"
+  },
+  "Sr2WO5": {
+   "formula": "Sr2WO5",
+   "raw_formulas": [
+    "Sr2WO5"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-O-Sr-W.pkl"
+  },
+  "SrY2O4": {
+   "formula": "SrY2O4",
+   "raw_formulas": [
+    "SrY2O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-O-Sr-Y.pkl"
+  },
+  "SrZnO2": {
+   "formula": "SrZnO2",
+   "raw_formulas": [
+    "SrZnO2"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/C-O-Sr-Zn.pkl"
+  },
+  "SrZrO3": {
+   "formula": "SrZrO3",
+   "raw_formulas": [
+    "SrZrO3"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Sr-Zr.pkl"
+  },
+  "Y2Ti2O7": {
+   "formula": "Y2Ti2O7",
+   "raw_formulas": [
+    "Y2Ti2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Ti-Y.pkl"
+  },
+  "Ti1.856O4": {
+   "formula": "Ti1.856O4",
+   "raw_formulas": [
+    "Ti1.856O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": null,
+    "nearest": "TiO2",
+    "l1": 0.0328
+   }
+  },
+  "TiZn2O4": {
+   "formula": "TiZn2O4",
+   "raw_formulas": [
+    "TiZn2O4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-Ti-Zn.pkl"
+  },
+  "V20.96W11.04O80": {
+   "formula": "V20.96W11.04O80",
+   "raw_formulas": [
+    "V20.96W11.04O80"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "V5W3O20",
+    "nearest": "V5W3O20",
+    "l1": 0.0171
+   }
+  },
+  "YVO4": {
+   "formula": "YVO4",
+   "raw_formulas": [
+    "YVO4"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/Bi-O-V-Y.pkl"
+  },
+  "V2Zn2O7": {
+   "formula": "V2Zn2O7",
+   "raw_formulas": [
+    "V2Zn2O7"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 1,
+   "integer": true,
+   "has_structure": true,
+   "source": "MIRA cache pd_shards/O-V-Zn.pkl"
+  },
+  "Zr3.76V0.24O8": {
+   "formula": "Zr3.76V0.24O8",
+   "raw_formulas": [
+    "Zr3.76V0.24O8"
+   ],
+   "roles": [
+    "product"
+   ],
+   "n_records": 1,
+   "n_clean_records": 0,
+   "integer": false,
+   "has_structure": false,
+   "source": "no structure",
+   "near_parent_E": {
+    "parent": "Zr15VO32",
+    "nearest": "Zr15VO32",
+    "l1": 0.0017
+   }
+  }
+ },
+ "wall_s": 211.9,
+ "cache_report": {
+  "pd_shards": {
+   "n_index_entries": 19861,
+   "object": "PhaseDiagram",
+   "entry_type": "ComputedStructureEntry",
+   "has_structure": true,
+   "energy": "MP corrected (GGA/GGA+U/r2SCAN mixing), e.g. MP GGA(+U)/r2SCAN mixing adjustment"
+  },
+  "mp_formula_set": {
+   "n": 50798,
+   "contents": "formula strings only (no energies, no structures)"
+  },
+  "data_raw_summary_json": {
+   "n_docs": 2529,
+   "fields": "material_id, formula_pretty, structure, energy_above_hull, is_stable, nsites (data_curation/data_pull_3.py)",
+   "n_inventory_phases_present": 128,
+   "note": "summary docs for MIRA synthesis targets; no energies beyond e_hull; not used (pd shards carry structure + energy)"
+  },
+  "phase24_reaction_energies": "Phase 24 computed none itself: transitions.jsonl carries the paper's per-pair reaction_energy_ev_per_atom (ledger field, nominal mixture composition), which is reused as-is in the 'paper' energy column; MIRA's research/phase24/*.py never calls PhaseDiagram."
+ }
+}
