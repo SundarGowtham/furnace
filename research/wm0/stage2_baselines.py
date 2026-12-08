@@ -53,7 +53,7 @@ def build():
         wf = collections.defaultdict(float)
         for p in r["next_state"]["phases"]:
             wf[ident[parse(p["formula"]).reduced_formula]] += p["weight_fraction"] or 0.0
-        new = {f: w for f, w in wf.items() if f not in pre}
+        new = {f: w for f, w in wf.items() if f not in pre and w > 0}
         T = r["action"]["T_C"] + 273.15
         mps = [mpt.get(p) for p in pre]
         re = RE[r["id"]]

@@ -1,28 +1,158 @@
 {
-  "meta": {
-    "name": "furnace argument object",
-    "version": "0.1.0",
-    "created": "2026-12-08",
-    "schema": "argument/SCHEMA.md",
-    "note": "Successor to MIRA (github.com/SundarGowtham/MIRA, frozen at ef0fec9). Engine copied from MIRA argument/ at ef0fec9. Strengths, qualities and severities are judgment calls; every edit to one carries a note."
+ "meta": {
+  "name": "furnace argument object",
+  "version": "0.1.0",
+  "created": "2026-12-08",
+  "schema": "argument/SCHEMA.md",
+  "note": "Successor to MIRA (github.com/SundarGowtham/MIRA, frozen at ef0fec9). Engine copied from MIRA argument/ at ef0fec9. Strengths, qualities and severities are judgment calls; every edit to one carries a note."
+ },
+ "nodes": [
+  {
+   "id": "Q1",
+   "type": "question",
+   "label": "Can a learned model predict solid-state reaction outcomes better than physics rules?",
+   "nov": 0.5,
+   "lab": 0.9,
+   "date": "2026-12-08",
+   "short": "Learned model beats physics rules?",
+   "claim": "C_learned",
+   "tiny": "Learned vs rules"
   },
-  "nodes": [
-    {"id": "Q1", "type": "question", "label": "Can a learned model predict solid-state reaction outcomes better than physics rules?", "nov": 0.5, "lab": 0.9, "date": "2026-12-08", "short": "Learned model beats physics rules?", "claim": "C_learned", "tiny": "Learned vs rules"},
-    {"id": "C_learned", "type": "claim", "label": "Pretrained-MLIP features predict reaction outcomes on held-out precursors better than physics rules", "role": "headline", "nov": 0.5, "lab": 0.9, "tag": "MLIP features beat rules"},
-    {"id": "C_robust", "type": "claim", "label": "The answer does not depend on which universal potential (UMA or MACE-MP-0) supplies the features", "role": "supporting", "nov": 0.4, "lab": 0.7, "tag": "Holds for both potentials"},
-    {"id": "C_rules_chance", "type": "claim", "label": "Thermodynamic rules (DFT reaction energy, Tammann) rank Precursor Genome outcomes at chance", "role": "supporting", "nov": 0.1, "lab": 0.95, "tag": "Rules at chance"},
-    {"id": "L_MIRA", "type": "literature", "label": "MIRA findings 39-40: element-filtered DB atoms recover lab sets; on the Precursor Genome no judge and no physics rule beats chance at matched T", "src": "github.com/SundarGowtham/MIRA @ ef0fec9, CLAUDE.md findings 39-40; docs/phases/PHASE24_RESULTS.md"},
-    {"id": "D_PG", "type": "dataset", "label": "Precursor Genome transitions (1,035 reactions, 655 clean)", "lab_truth": true, "unit": "reaction", "n_units": 655, "n_chem": 46, "quality": 0.7, "src": "../MIRA/results/phase24/transitions.jsonl @ ef0fec9 (Walters et al., arXiv 2607.09903, CC BY 4.0, github.com/lauren-walters/precursor-genome@78cb026)", "status": "used", "license": "CC BY 4.0", "note": "n_units = clean records (expert quality 1, T and phases present, no physical failure); n_chem = 46 precursors. Quality 0.7 carried over from MIRA's D_PG: single run per pair, one Tammann temperature per pair, no stated phase-fraction noise."},
-    {"id": "M_UMA", "type": "method", "label": "UMA (FAIR, uma-s-1p1, omat task) as a frozen feature extractor: relaxed energy, formation energy, mean-pooled last-layer node embedding", "date": "2026-12-08"},
-    {"id": "M_MACE", "type": "method", "label": "MACE-MP-0 medium as a frozen feature extractor: relaxed energy, formation energy, mean-pooled last-layer node embedding", "date": "2026-12-08"},
-    {"id": "X_WM0", "type": "experiment", "label": "WM-0: MLIP energies and embeddings on the Precursor Genome; baselines on held-out precursors", "date": "2026-12-09", "status": "planned", "family": "world-model", "phase": "WM0", "hypothetical": {"strength": 0.6, "claims": {"C_learned": 1, "C_robust": 1, "C_rules_chance": 1}}, "src": "misc/WM0_PROMPTS.md"}
-  ],
-  "edges": [
-    {"s": "C_robust", "t": "C_learned", "type": "requires"},
-    {"s": "L_MIRA", "t": "C_rules_chance", "type": "supports", "w": 0.4, "note": "MIRA P-24-2: DFT reaction-energy rule 0.529 [0.430,0.627], n=86 matched-T comparisons; Tammann 0.605 [0.494,0.714]. Underpowered (gate G24 failed)."},
-    {"s": "X_WM0", "t": "Q1", "type": "asks"},
-    {"s": "X_WM0", "t": "D_PG", "type": "uses"},
-    {"s": "X_WM0", "t": "M_UMA", "type": "uses"},
-    {"s": "X_WM0", "t": "M_MACE", "type": "uses"}
-  ]
+  {
+   "id": "C_learned",
+   "type": "claim",
+   "label": "Pretrained-MLIP features predict reaction outcomes on held-out precursors better than physics rules",
+   "role": "headline",
+   "nov": 0.5,
+   "lab": 0.9,
+   "tag": "MLIP features beat rules"
+  },
+  {
+   "id": "C_robust",
+   "type": "claim",
+   "label": "The answer does not depend on which universal potential (UMA or MACE-MP-0) supplies the features",
+   "role": "supporting",
+   "nov": 0.4,
+   "lab": 0.7,
+   "tag": "Holds for both potentials"
+  },
+  {
+   "id": "C_rules_chance",
+   "type": "claim",
+   "label": "Thermodynamic rules (DFT reaction energy, Tammann) rank Precursor Genome outcomes at chance",
+   "role": "supporting",
+   "nov": 0.1,
+   "lab": 0.95,
+   "tag": "Rules at chance"
+  },
+  {
+   "id": "L_MIRA",
+   "type": "literature",
+   "label": "MIRA findings 39-40: element-filtered DB atoms recover lab sets; on the Precursor Genome no judge and no physics rule beats chance at matched T",
+   "src": "github.com/SundarGowtham/MIRA @ ef0fec9, CLAUDE.md findings 39-40; docs/phases/PHASE24_RESULTS.md"
+  },
+  {
+   "id": "D_PG",
+   "type": "dataset",
+   "label": "Precursor Genome transitions (1,035 reactions, 655 clean)",
+   "lab_truth": true,
+   "unit": "reaction",
+   "n_units": 655,
+   "n_chem": 46,
+   "quality": 0.7,
+   "src": "../MIRA/results/phase24/transitions.jsonl @ ef0fec9 (Walters et al., arXiv 2607.09903, CC BY 4.0, github.com/lauren-walters/precursor-genome@78cb026)",
+   "status": "used",
+   "license": "CC BY 4.0",
+   "note": "n_units = clean records (expert quality 1, T and phases present, no physical failure); n_chem = 46 precursors. Quality 0.7 carried over from MIRA's D_PG: single run per pair, one Tammann temperature per pair, no stated phase-fraction noise."
+  },
+  {
+   "id": "M_UMA",
+   "type": "method",
+   "label": "UMA (FAIR, uma-s-1p1, omat task) as a frozen feature extractor: relaxed energy, formation energy, mean-pooled last-layer node embedding",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "M_MACE",
+   "type": "method",
+   "label": "MACE-MP-0 medium as a frozen feature extractor: relaxed energy, formation energy, mean-pooled last-layer node embedding",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "X_WM0",
+   "type": "experiment",
+   "label": "WM-0: MLIP energies and embeddings on the Precursor Genome; baselines on held-out precursors",
+   "date": "2026-12-09",
+   "status": "planned",
+   "family": "world-model",
+   "phase": "WM0",
+   "hypothetical": {
+    "strength": 0.6,
+    "claims": {
+     "C_learned": 1,
+     "C_robust": 1,
+     "C_rules_chance": 1
+    }
+   },
+   "src": "misc/WM0_PROMPTS.md; docs/WM0_PREREG.md; results/wm0/stage0_inventory.json",
+   "note": "Stage 0 (2026-12-08): strict structure coverage 163/276 (59%) of clean-record phases, below Gate W0's 90% bar (158 refined non-integer products). User instructed 2026-12-08 to chain all stages overnight without waiting; Stage 2 runs past the gate, as stated in the prereg."
+  },
+  {
+   "id": "M_wm0_prereg",
+   "type": "method",
+   "label": "WM-0 pre-registration: group 5-fold by precursor, Task A AUROC / Task B top-1, precursor-cluster bootstrap, LR primary",
+   "date": "2026-12-08",
+   "src": "docs/WM0_PREREG.md; research/wm0/stage2_baselines.py"
+  },
+  {
+   "id": "M_rules",
+   "type": "method",
+   "label": "Physics rules: Tammann ratio, reaction-energy threshold, most-negative product (MP, UMA, MACE energies)",
+   "date": "2026-12-08",
+   "src": "docs/WM0_PREREG.md"
+  }
+ ],
+ "edges": [
+  {
+   "s": "C_robust",
+   "t": "C_learned",
+   "type": "requires"
+  },
+  {
+   "s": "L_MIRA",
+   "t": "C_rules_chance",
+   "type": "supports",
+   "w": 0.4,
+   "note": "MIRA P-24-2: DFT reaction-energy rule 0.529 [0.430,0.627], n=86 matched-T comparisons; Tammann 0.605 [0.494,0.714]. Underpowered (gate G24 failed)."
+  },
+  {
+   "s": "X_WM0",
+   "t": "Q1",
+   "type": "asks"
+  },
+  {
+   "s": "X_WM0",
+   "t": "D_PG",
+   "type": "uses"
+  },
+  {
+   "s": "X_WM0",
+   "t": "M_UMA",
+   "type": "uses"
+  },
+  {
+   "s": "X_WM0",
+   "t": "M_MACE",
+   "type": "uses"
+  },
+  {
+   "s": "X_WM0",
+   "t": "M_wm0_prereg",
+   "type": "uses"
+  },
+  {
+   "s": "X_WM0",
+   "t": "M_rules",
+   "type": "uses"
+  }
+ ]
 }

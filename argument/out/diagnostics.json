@@ -55,8 +55,8 @@
   "loop_examples": {},
   "betti0": 3,
   "betti1_cycle_rank": 0,
-  "n_nodes": 9,
-  "n_edges": 6
+  "n_nodes": 11,
+  "n_edges": 8
  },
  "swings": [
   {
