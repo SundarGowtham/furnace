@@ -81,8 +81,8 @@
    "id": "X_WM0",
    "type": "experiment",
    "label": "WM-0: MLIP energies and embeddings on the Precursor Genome; baselines on held-out precursors",
-   "date": "2026-12-09",
-   "status": "planned",
+   "date": "2026-12-08",
+   "status": "done",
    "family": "world-model",
    "phase": "WM0",
    "hypothetical": {
@@ -93,8 +93,8 @@
      "C_rules_chance": 1
     }
    },
-   "src": "misc/WM0_PROMPTS.md; docs/WM0_PREREG.md; results/wm0/stage0_inventory.json",
-   "note": "Stage 0 (2026-12-08): strict structure coverage 163/276 (59%) of clean-record phases, below Gate W0's 90% bar (158 refined non-integer products). User instructed 2026-12-08 to chain all stages overnight without waiting; Stage 2 runs past the gate, as stated in the prereg."
+   "src": "docs/WM0_PREREG.md; docs/WM0_RESULTS.md; results/wm0/stage0_inventory.json; results/wm0/stage1_summary.json; results/wm0/stage1_manifest_uma.json; results/wm0/stage1_manifest_mace.json; results/wm0/stage2_scores.json; results/wm0/stage2_predictions.jsonl; results/wm0/stage2_explore_E.json",
+   "note": "Stage 0 (2026-12-08): strict structure coverage 163/276 (59%) of clean-record phases, below Gate W0's 90% bar (158 refined non-integer products). User instructed 2026-12-08 to chain all stages overnight without waiting; Stage 2 runs past the gate, as stated in the prereg. Ran 2026-12-08: Stage 1 both potentials 7,521/7,521 relaxed; Stage 2 per prereg 26ce4ca. Date moved 2026-12-09 -> 2026-12-08 (finished same day)."
   },
   {
    "id": "M_wm0_prereg",
@@ -109,6 +109,78 @@
    "label": "Physics rules: Tammann ratio, reaction-energy threshold, most-negative product (MP, UMA, MACE energies)",
    "date": "2026-12-08",
    "src": "docs/WM0_PREREG.md"
+  },
+  {
+   "id": "R_W0gate",
+   "type": "result",
+   "label": "Gate W0: strict structure coverage 163/276 (59%) of clean-record phases, bar 90%; 379/655 clean records fully featured",
+   "verdict": "fail",
+   "q": "Q1",
+   "date": "2026-12-08",
+   "src": "docs/WM0_RESULTS.md Gate W0"
+  },
+  {
+   "id": "R_W0mlip",
+   "type": "result",
+   "label": "MLIP E_f vs MP (n=265 inventory): UMA MAE 0.051, MACE 0.067 eV/atom; UMA-MACE 0.027; outliers systematic (Bi/Sb/Pb/Sn/Ge/Si oxides, carbonates, all over-bound) [E cause]",
+   "verdict": "finding",
+   "q": "Q1",
+   "date": "2026-12-08",
+   "src": "docs/WM0_RESULTS.md Stage 1 sanity"
+  },
+  {
+   "id": "R_W0rxn",
+   "type": "result",
+   "label": "[E] MP/UMA/MACE agree on reaction-energy sign 95% (n=372 clean pairs) but on the most-negative product only 51% (n=655)",
+   "verdict": "finding",
+   "q": "Q1",
+   "date": "2026-12-08",
+   "src": "docs/WM0_RESULTS.md Stage 1 item 4"
+  },
+  {
+   "id": "R_W0-1",
+   "type": "result",
+   "label": "P-W0-1 holds: reaction-energy rule beats majority on Task A, UMA +0.187 [0.139,0.232], MACE +0.205 [0.156,0.248] (AUROC 0.687/0.706, n=655)",
+   "verdict": "pass",
+   "q": "Q1",
+   "date": "2026-12-08",
+   "src": "docs/WM0_RESULTS.md P-W0-1"
+  },
+  {
+   "id": "R_W0-2",
+   "type": "result",
+   "label": "P-W0-2 fails for both: embedding LR vs best rule on Task A, UMA +0.010 [-0.045,0.067], MACE -0.006 [-0.069,0.062]",
+   "verdict": "fail",
+   "q": "Q1",
+   "date": "2026-12-08",
+   "src": "docs/WM0_RESULTS.md P-W0-2"
+  },
+  {
+   "id": "R_W0-3",
+   "type": "result",
+   "label": "P-W0-3 holds for both: embedding LR vs best Task B rule, UMA +0.047 [0.009,0.090], MACE +0.063 [0.024,0.102]; but the best rule (0.110) is below majority (0.126)",
+   "verdict": "pass",
+   "q": "Q1",
+   "date": "2026-12-08",
+   "src": "docs/WM0_RESULTS.md P-W0-3"
+  },
+  {
+   "id": "R_W0-4",
+   "type": "result",
+   "label": "P-W0-4 holds: UMA vs MACE embedding LR on Task A +0.016 [-0.037,0.068]",
+   "verdict": "pass",
+   "q": "Q1",
+   "date": "2026-12-08",
+   "src": "docs/WM0_RESULTS.md P-W0-4"
+  },
+  {
+   "id": "R_W0e",
+   "type": "result",
+   "label": "[E] 257/390 Task A positives are single-precursor changes; on cross-reactions Tammann (0.726) matches the energy rules (0.717); GBT on MP energies + T (no embeddings) matches embedding models on Task B",
+   "verdict": "finding",
+   "q": "Q1",
+   "date": "2026-12-08",
+   "src": "docs/WM0_RESULTS.md follow-ups [E]"
   }
  ],
  "edges": [
@@ -153,6 +225,101 @@
    "s": "X_WM0",
    "t": "M_rules",
    "type": "uses"
+  },
+  {
+   "s": "X_WM0",
+   "t": "R_W0gate",
+   "type": "yields"
+  },
+  {
+   "s": "X_WM0",
+   "t": "R_W0mlip",
+   "type": "yields"
+  },
+  {
+   "s": "X_WM0",
+   "t": "R_W0rxn",
+   "type": "yields"
+  },
+  {
+   "s": "X_WM0",
+   "t": "R_W0-1",
+   "type": "yields"
+  },
+  {
+   "s": "X_WM0",
+   "t": "R_W0-2",
+   "type": "yields"
+  },
+  {
+   "s": "X_WM0",
+   "t": "R_W0-3",
+   "type": "yields"
+  },
+  {
+   "s": "X_WM0",
+   "t": "R_W0-4",
+   "type": "yields"
+  },
+  {
+   "s": "X_WM0",
+   "t": "R_W0e",
+   "type": "yields"
+  },
+  {
+   "s": "R_W0-1",
+   "t": "C_rules_chance",
+   "type": "attacks",
+   "note": "MLIP and MP reaction-energy rules beat chance on 'does anything form' (a different question from MIRA P-24-2's recipe ranking)",
+   "w": 0.3
+  },
+  {
+   "s": "R_W0-2",
+   "t": "C_learned",
+   "type": "attacks",
+   "note": "embeddings add nothing over one energy number on Task A, for both potentials",
+   "w": 0.5
+  },
+  {
+   "s": "R_W0-3",
+   "t": "C_learned",
+   "type": "supports",
+   "note": "weak: the beaten rule is below majority; [E] GBT without embeddings does as well",
+   "w": 0.15
+  },
+  {
+   "s": "R_W0e",
+   "t": "C_learned",
+   "type": "attacks",
+   "note": "[E] Task B gain does not need embeddings; Task A edge of energy rules sits in single-precursor chemistry",
+   "w": 0.2
+  },
+  {
+   "s": "R_W0-4",
+   "t": "C_robust",
+   "type": "supports",
+   "note": "UMA and MACE give indistinguishable embedding models; CI half-width ~0.05",
+   "w": 0.3
+  },
+  {
+   "s": "R_W0mlip",
+   "t": "C_robust",
+   "type": "supports",
+   "note": "the two potentials agree with each other (0.027) twice as closely as with MP",
+   "w": 0.2
+  },
+  {
+   "s": "R_W0e",
+   "t": "C_rules_chance",
+   "type": "supports",
+   "note": "[E] on genuine cross-reactions the energy rules are no better than Tammann",
+   "w": 0.15
+  },
+  {
+   "s": "R_W0gate",
+   "t": "Q1",
+   "type": "motivates",
+   "note": "phase identity (refined non-stoichiometric products) must be fixed before the next model"
   }
  ]
 }

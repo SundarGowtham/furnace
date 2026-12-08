@@ -1,13 +1,78 @@
 {
  "credence": {
-  "C_rules_chance": 0.69,
-  "C_learned": 0.5,
-  "C_robust": 0.5
+  "C_robust": 0.702,
+  "C_rules_chance": 0.633,
+  "C_learned": 0.197
  },
  "headline": [
   "C_learned"
  ],
  "leverage_top": [
+  {
+   "param": "w",
+   "name": "R_W0-2 -att-> C_learned",
+   "ref": [
+    "R_W0-2",
+    "C_learned"
+   ],
+   "value": 0.5,
+   "d_headline": -0.2425625937567653,
+   "d_root": -0.2425625937567653
+  },
+  {
+   "param": "w",
+   "name": "R_W0-3 -sup-> C_learned",
+   "ref": [
+    "R_W0-3",
+    "C_learned"
+   ],
+   "value": 0.15,
+   "d_headline": 0.2425625937567653,
+   "d_root": 0.2425625937567653
+  },
+  {
+   "param": "w",
+   "name": "R_W0e -att-> C_learned",
+   "ref": [
+    "R_W0e",
+    "C_learned"
+   ],
+   "value": 0.2,
+   "d_headline": -0.2425625937567653,
+   "d_root": -0.2425625937567653
+  },
+  {
+   "param": "q",
+   "name": "quality of D_PG",
+   "ref": [
+    "D_PG"
+   ],
+   "value": 0.7,
+   "d_headline": -0.11878441096680763,
+   "d_root": -0.11878441096680763
+  },
+  {
+   "param": "w",
+   "name": "R_W0-4 -sup-> C_robust",
+   "ref": [
+    "R_W0-4",
+    "C_robust"
+   ],
+   "value": 0.3,
+   "d_headline": 0.10052067777891117,
+   "d_root": 0.10052067777891117
+  },
+  {
+   "param": "w",
+   "name": "R_W0mlip -sup-> C_robust",
+   "ref": [
+    "R_W0mlip",
+    "C_robust"
+   ],
+   "value": 0.2,
+   "d_headline": 0.10052067777891117,
+   "d_root": 0.10052067777891117
+  },
   {
    "param": "w",
    "name": "L_MIRA -sup-> C_rules_chance",
@@ -20,12 +85,24 @@
    "d_root": 0.0
   },
   {
-   "param": "q",
-   "name": "quality of D_PG",
+   "param": "w",
+   "name": "R_W0-1 -att-> C_rules_chance",
    "ref": [
-    "D_PG"
+    "R_W0-1",
+    "C_rules_chance"
    ],
-   "value": 0.7,
+   "value": 0.3,
+   "d_headline": 0.0,
+   "d_root": 0.0
+  },
+  {
+   "param": "w",
+   "name": "R_W0e -sup-> C_rules_chance",
+   "ref": [
+    "R_W0e",
+    "C_rules_chance"
+   ],
+   "value": 0.15,
    "d_headline": 0.0,
    "d_root": 0.0
   }
@@ -35,10 +112,19 @@
    {
     "x": "X_WM0",
     "label": "WM-0: MLIP energies and embeddings on the Precursor Genome; baselines on held-out precursors",
-    "date": "2026-12-09",
-    "status": "planned",
+    "date": "2026-12-08",
+    "status": "done",
     "scale": 3.5,
-    "verdicts": [],
+    "verdicts": [
+     "fail",
+     "finding",
+     "finding",
+     "pass",
+     "fail",
+     "pass",
+     "pass",
+     "finding"
+    ],
     "class": "first"
    }
   ]
@@ -51,27 +137,55 @@
   "unrepaired_cracks": []
  },
  "topology": {
-  "question_loops": {},
-  "loop_examples": {},
-  "betti0": 3,
-  "betti1_cycle_rank": 0,
-  "n_nodes": 11,
-  "n_edges": 8
+  "question_loops": {
+   "Q1": 1
+  },
+  "loop_examples": {
+   "Q1": [
+    [
+     "Q1",
+     "X_WM0",
+     "R_W0gate"
+    ]
+   ]
+  },
+  "betti0": 1,
+  "betti1_cycle_rank": 6,
+  "n_nodes": 19,
+  "n_edges": 24
  },
- "swings": [
+ "swings": [],
+ "trajectory": [
   {
-   "x": "X_WM0",
-   "label": "WM-0: MLIP energies and embeddings on the Precursor Genome; baselines on held-out precursors",
-   "effective_strength": 0.514,
-   "swing_all_claims": 1.364,
-   "swing_headline": 0.473,
-   "root_if_pass": 0.542,
-   "root_if_fail": 0.069
+   "date": "2026-12-08",
+   "experiments": [
+    "X_WM0"
+   ],
+   "credence": {
+    "C_learned": 0.197,
+    "C_robust": 0.702,
+    "C_rules_chance": 0.633
+   },
+   "headline_movement": 0.0
   }
  ],
- "trajectory": [],
  "tensions": {
-  "contested": [],
+  "contested": [
+   {
+    "claim": "C_rules_chance",
+    "for": 0.528,
+    "against": 0.257,
+    "balance": 0.486,
+    "p": 0.633
+   },
+   {
+    "claim": "C_learned",
+    "for": 0.128,
+    "against": 0.599,
+    "balance": 0.214,
+    "p": 0.197
+   }
+  ],
   "reversals": []
  }
 }

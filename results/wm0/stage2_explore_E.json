@@ -1,0 +1,362 @@
+{
+ "script": "research/wm0/stage2_explore.py",
+ "git_commit": "54c9b7f",
+ "tag": "[E] all results post hoc",
+ "A_T_only": {
+  "point": 0.5742,
+  "ci95": [
+   0.4977,
+   0.6465
+  ]
+ },
+ "A_rule_dE_mace_minus_T_only": {
+  "point": 0.1313,
+  "ci95": [
+   0.0367,
+   0.2275
+  ]
+ },
+ "A_rule_dE_uma_minus_T_only": {
+  "point": 0.1132,
+  "ci95": [
+   0.0174,
+   0.2115
+  ]
+ },
+ "A_rule_dE_mp_minus_T_only": {
+  "point": 0.0987,
+  "ci95": [
+   0.0095,
+   0.1917
+  ]
+ },
+ "A_lr_E+T+emb_uma_minus_T_only": {
+  "point": 0.1411,
+  "ci95": [
+   0.063,
+   0.2278
+  ]
+ },
+ "A_spearman_T_minE_mace": 0.1338,
+ "A_positive_kinds": {
+  "single": 257,
+  "cross": 133,
+  "none": 265
+ },
+ "A_positives_single_vs_negatives": {
+  "rule_dE_mace": {
+   "point": 0.6995,
+   "ci95": [
+    0.6419,
+    0.7494
+   ],
+   "n_rows": 940
+  },
+  "rule_dE_uma": {
+   "point": 0.6725,
+   "ci95": [
+    0.6157,
+    0.7269
+   ],
+   "n_rows": 940
+  },
+  "rule_dE_mp": {
+   "point": 0.6725,
+   "ci95": [
+    0.6198,
+    0.7189
+   ],
+   "n_rows": 940
+  },
+  "tammann": {
+   "point": 0.5395,
+   "ci95": [
+    0.4949,
+    0.5829
+   ],
+   "n_rows": 940
+  },
+  "lr_E+T+emb_uma": {
+   "point": 0.6986,
+   "ci95": [
+    0.6429,
+    0.7561
+   ],
+   "n_rows": 940
+  },
+  "lr_E+T+emb_mace": {
+   "point": 0.6842,
+   "ci95": [
+    0.6234,
+    0.7449
+   ],
+   "n_rows": 940
+  }
+ },
+ "A_positives_cross_vs_negatives": {
+  "rule_dE_mace": {
+   "point": 0.7172,
+   "ci95": [
+    0.665,
+    0.7647
+   ],
+   "n_rows": 714
+  },
+  "rule_dE_uma": {
+   "point": 0.7166,
+   "ci95": [
+    0.665,
+    0.7635
+   ],
+   "n_rows": 714
+  },
+  "rule_dE_mp": {
+   "point": 0.6734,
+   "ci95": [
+    0.6255,
+    0.7177
+   ],
+   "n_rows": 714
+  },
+  "tammann": {
+   "point": 0.7258,
+   "ci95": [
+    0.6787,
+    0.7725
+   ],
+   "n_rows": 714
+  },
+  "lr_E+T+emb_uma": {
+   "point": 0.7478,
+   "ci95": [
+    0.697,
+    0.7974
+   ],
+   "n_rows": 714
+  },
+  "lr_E+T+emb_mace": {
+   "point": 0.7289,
+   "ci95": [
+    0.6731,
+    0.7815
+   ],
+   "n_rows": 714
+  }
+ },
+ "B_vs_majority": {
+  "lr_E+T+emb_uma - majority": {
+   "point": 0.0314,
+   "ci95": [
+    -0.0134,
+    0.0834
+   ]
+  },
+  "lr_E+T+emb_mace - majority": {
+   "point": 0.0471,
+   "ci95": [
+    0.0093,
+    0.0923
+   ]
+  },
+  "gbt_E+T+emb_uma - majority": {
+   "point": 0.0514,
+   "ci95": [
+    0.0201,
+    0.0852
+   ]
+  },
+  "gbt_E+T+emb_mace - majority": {
+   "point": 0.0457,
+   "ci95": [
+    0.0083,
+    0.0817
+   ]
+  },
+  "gbt_E+T_mp - majority": {
+   "point": 0.0543,
+   "ci95": [
+    0.0151,
+    0.0965
+   ]
+  }
+ },
+ "B_reachable_subset": {
+  "n_reactions": 202,
+  "scores": {
+   "majority": {
+    "point": 0.2458,
+    "ci95": [
+     0.1904,
+     0.305
+    ],
+    "n_rows": 358
+   },
+   "rule_most_negative_mp": {
+    "point": 0.1844,
+    "ci95": [
+     0.1268,
+     0.2519
+    ],
+    "n_rows": 358
+   },
+   "rule_most_negative_uma": {
+    "point": 0.2151,
+    "ci95": [
+     0.1428,
+     0.2918
+    ],
+    "n_rows": 358
+   },
+   "rule_most_negative_mace": {
+    "point": 0.1955,
+    "ci95": [
+     0.1267,
+     0.2715
+    ],
+    "n_rows": 358
+   },
+   "lr_E+T_mp": {
+    "point": 0.1536,
+    "ci95": [
+     0.1019,
+     0.213
+    ],
+    "n_rows": 358
+   },
+   "lr_E+T_uma": {
+    "point": 0.1341,
+    "ci95": [
+     0.0831,
+     0.1919
+    ],
+    "n_rows": 358
+   },
+   "lr_E+T_mace": {
+    "point": 0.1341,
+    "ci95": [
+     0.0812,
+     0.194
+    ],
+    "n_rows": 358
+   },
+   "lr_E+T+emb_uma": {
+    "point": 0.3073,
+    "ci95": [
+     0.2443,
+     0.3786
+    ],
+    "n_rows": 358
+   },
+   "lr_E+T+emb_mace": {
+    "point": 0.338,
+    "ci95": [
+     0.2759,
+     0.4047
+    ],
+    "n_rows": 358
+   },
+   "gbt_E+T_mp": {
+    "point": 0.352,
+    "ci95": [
+     0.2884,
+     0.4239
+    ],
+    "n_rows": 358
+   },
+   "gbt_E+T_uma": {
+    "point": 0.3101,
+    "ci95": [
+     0.2372,
+     0.3868
+    ],
+    "n_rows": 358
+   },
+   "gbt_E+T_mace": {
+    "point": 0.324,
+    "ci95": [
+     0.2514,
+     0.4036
+    ],
+    "n_rows": 358
+   },
+   "gbt_E+T+emb_uma": {
+    "point": 0.3464,
+    "ci95": [
+     0.2916,
+     0.4075
+    ],
+    "n_rows": 358
+   },
+   "gbt_E+T+emb_mace": {
+    "point": 0.3352,
+    "ci95": [
+     0.2638,
+     0.4112
+    ],
+    "n_rows": 358
+   }
+  }
+ },
+ "B_most_common_tops": [
+  [
+   "BaCO3",
+   27
+  ],
+  [
+   "Li2CO3",
+   20
+  ],
+  [
+   "Ge5O11",
+   19
+  ],
+  [
+   "Sn1.808O4",
+   17
+  ],
+  [
+   "Pb3O4",
+   14
+  ],
+  [
+   "Ni15O16",
+   13
+  ],
+  [
+   "Co11O16",
+   11
+  ],
+  [
+   "FeH4(CO3)2",
+   11
+  ],
+  [
+   "Ag",
+   9
+  ],
+  [
+   "Co9O13",
+   9
+  ],
+  [
+   "Fe21O32",
+   9
+  ],
+  [
+   "Li2O",
+   9
+  ],
+  [
+   "Mn2O3",
+   9
+  ],
+  [
+   "Zr19O40",
+   8
+  ],
+  [
+   "PH5NO4",
+   8
+  ]
+ ]
+}
