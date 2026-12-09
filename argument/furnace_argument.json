@@ -181,6 +181,54 @@
    "q": "Q1",
    "date": "2026-12-08",
    "src": "docs/WM0_RESULTS.md follow-ups [E]"
+  },
+  {
+   "id": "C_thermo",
+   "type": "claim",
+   "role": "supporting",
+   "nov": 0.5,
+   "lab": 0.9,
+   "label": "Equilibrium free energy at the furnace temperature (solids by Bartel's G(T), gases at air partial pressures) predicts which precursor pairs cross-react, beyond Tammann's rule",
+   "tag": "Finite-T thermo beats Tammann"
+  },
+  {
+   "id": "M_gibbs",
+   "type": "method",
+   "date": "2026-12-09",
+   "label": "Finite-T reaction free energy: Bartel et al. 2018 SISSO G(T) for solids (pymatgen GibbsComputedStructureEntry) on MP-2020 (primary) and UMA (secondary) formation energies; gases NIST-JANAF dG_f(T) + kT ln p in air",
+   "src": "docs/WM1_PREREG.md; research/wm1/stage2_free_energy.py"
+  },
+  {
+   "id": "M_labels_merge",
+   "type": "method",
+   "date": "2026-12-09",
+   "label": "Phase-identity merge rule: a refined product maps to the nearest MP phase (e_hull <= 0.1, same elements) within L1 <= 0.02; A1 single-precursor and A2 cross-reaction labels",
+   "src": "docs/WM1_PREREG.md; research/wm1/stage0_labels.py"
+  },
+  {
+   "id": "M_wm1_prereg",
+   "type": "method",
+   "date": "2026-12-09",
+   "label": "WM-1 pre-registration: WM-0 precursor-group folds and precursor bootstrap; P-W1-1..3 AUROC tests on A2/A1; label-rule and cutoff checks secondary",
+   "src": "docs/WM1_PREREG.md"
+  },
+  {
+   "id": "X_WM1",
+   "type": "experiment",
+   "date": "2026-12-09",
+   "status": "planned",
+   "family": "world-model",
+   "phase": "WM1",
+   "label": "WM-1: fixed phase labels, A1/A2 tasks, finite-temperature free energy vs 0 K energy and Tammann",
+   "hypothetical": {
+    "strength": 0.5,
+    "claims": {
+     "C_thermo": 1,
+     "C_rules_chance": -1
+    }
+   },
+   "src": "misc/WM1_PROMPTS.md; docs/WM1_PREREG.md",
+   "note": "Registered 2026-12-09 before any WM-1 computation. Same data as WM-0 (D_PG), new method (finite-T free energy) and new unit of answer (A2 cross-reaction label): a tight revisit."
   }
  ],
  "edges": [
@@ -320,6 +368,48 @@
    "t": "Q1",
    "type": "motivates",
    "note": "phase identity (refined non-stoichiometric products) must be fixed before the next model"
+  },
+  {
+   "s": "X_WM1",
+   "t": "Q1",
+   "type": "asks"
+  },
+  {
+   "s": "X_WM1",
+   "t": "D_PG",
+   "type": "uses"
+  },
+  {
+   "s": "X_WM1",
+   "t": "M_UMA",
+   "type": "uses"
+  },
+  {
+   "s": "X_WM1",
+   "t": "M_rules",
+   "type": "uses"
+  },
+  {
+   "s": "X_WM1",
+   "t": "M_gibbs",
+   "type": "uses"
+  },
+  {
+   "s": "X_WM1",
+   "t": "M_labels_merge",
+   "type": "uses"
+  },
+  {
+   "s": "X_WM1",
+   "t": "M_wm1_prereg",
+   "type": "uses"
+  },
+  {
+   "s": "R_W0e",
+   "t": "C_thermo",
+   "type": "attacks",
+   "w": 0.15,
+   "note": "[E] WM-0: on cross-reactions the 0 K energy rule (0.717) does not beat Tammann (0.726); the 0 K energy omits gas entropy and temperature"
   }
  ]
 }
