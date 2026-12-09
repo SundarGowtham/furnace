@@ -1,0 +1,445 @@
+{
+ "script": "research/wm1/stage0_labels.py",
+ "git_commit": "cd6ef9f",
+ "n_clean": 655,
+ "rules": {
+  "merge": "MP parent e_hull <= 0.1, same elements, L1 <= 0.02",
+  "distinct": "every refined formula is its own phase",
+  "merge_e005": "as merge with e_hull <= 0.05"
+ },
+ "note": "labels and counts only; computed before docs/WM1_PREREG.md was committed; no WM-1 score seen",
+ "summary": {
+  "merge": {
+   "n": 655,
+   "A_pos": 385,
+   "A1_pos": 296,
+   "A1_base_rate": 0.4519,
+   "A2_n": 646,
+   "A2_pos": 128,
+   "A2_base_rate": 0.1981,
+   "A1_and_A2": 41,
+   "new_kinds": {
+    "single": 425,
+    "cross": 158,
+    "open_only": 3
+   },
+   "n_reactions_with_a_mapped_product": 170
+  },
+  "distinct": {
+   "n": 655,
+   "A_pos": 449,
+   "A1_pos": 375,
+   "A1_base_rate": 0.5725,
+   "A2_n": 646,
+   "A2_pos": 128,
+   "A2_base_rate": 0.1981,
+   "A1_and_A2": 56,
+   "new_kinds": {
+    "single": 539,
+    "cross": 159,
+    "open_only": 3
+   },
+   "n_reactions_with_a_mapped_product": 0
+  },
+  "merge_e005": {
+   "n": 655,
+   "A_pos": 381,
+   "A1_pos": 292,
+   "A1_base_rate": 0.4458,
+   "A2_n": 646,
+   "A2_pos": 128,
+   "A2_base_rate": 0.1981,
+   "A1_and_A2": 41,
+   "new_kinds": {
+    "single": 420,
+    "cross": 159,
+    "open_only": 3
+   },
+   "n_reactions_with_a_mapped_product": 164
+  }
+ },
+ "shared_cation_reactions": [
+  {
+   "id": "PG_0405",
+   "precursors": [
+    "BaCO3",
+    "BaO2"
+   ]
+  },
+  {
+   "id": "PG_2629",
+   "precursors": [
+    "MnO",
+    "MnO2"
+   ]
+  },
+  {
+   "id": "PG_2726",
+   "precursors": [
+    "Mn3O4",
+    "MnO"
+   ]
+  },
+  {
+   "id": "PG_2729",
+   "precursors": [
+    "Mn3O4",
+    "MnO2"
+   ]
+  },
+  {
+   "id": "PG_2827",
+   "precursors": [
+    "Mn2O3",
+    "Mn3O4"
+   ]
+  },
+  {
+   "id": "PG_2829",
+   "precursors": [
+    "Mn2O3",
+    "MnO2"
+   ]
+  },
+  {
+   "id": "PG_1312",
+   "precursors": [
+    "Fe2O3",
+    "Fe3O4"
+   ]
+  },
+  {
+   "id": "PG_1314",
+   "precursors": [
+    "Fe2O3",
+    "Fe(CO2)2"
+   ]
+  },
+  {
+   "id": "PG_2031",
+   "precursors": [
+    "KP(HO2)2",
+    "PH9(NO2)2"
+   ]
+  }
+ ],
+ "A_changes_merge_vs_wm0": {
+  "n_changed": 5,
+  "wm0_pos_now_neg": 5,
+  "wm0_neg_now_pos": 0,
+  "wm0_A_pos": 390
+ },
+ "label_changes_merge_vs_distinct": {
+  "A": 64,
+  "A1": 79,
+  "A2": 0
+ },
+ "label_changes_merge_vs_merge_e005": {
+  "A": 4,
+  "A1": 4,
+  "A2": 0
+ },
+ "merge_mapped_formulas": {
+  "n": 52,
+  "map": {
+   "Ba2O3.888": [
+    "BaO2",
+    0.0127
+   ],
+   "Co15.97622091Ni8.02377909O32": [
+    "Co2NiO4",
+    0.0008
+   ],
+   "Co15.99445545Sn8.00554455O32": [
+    "Co2SnO4",
+    0.0002
+   ],
+   "Co18.24Cu5.76O32": [
+    "Co9Cu3O16",
+    0.0086
+   ],
+   "Co22.16O32": [
+    "Co23O32",
+    0.018
+   ],
+   "Co23.36O32": [
+    "Co29O40",
+    0.0034
+   ],
+   "Cr10.656Mo0.672O18": [
+    "Cr14MoO24",
+    0.0087
+   ],
+   "Fe11.88O18": [
+    "Fe2O3",
+    0.0048
+   ],
+   "Fe11.9052O18": [
+    "Fe2O3",
+    0.0038
+   ],
+   "Fe11.9208O18": [
+    "Fe2O3",
+    0.0032
+   ],
+   "Fe11.928O18": [
+    "Fe2O3",
+    0.0029
+   ],
+   "Fe21.16O31.92": [
+    "Fe2O3",
+    0.0027
+   ],
+   "Fe21.28": [
+    "Fe",
+    0.0
+   ],
+   "Fe21.34O32": [
+    "Fe2O3",
+    0.0001
+   ],
+   "Fe23.12O32": [
+    "Fe41O56",
+    0.0065
+   ],
+   "Fe23.176O32": [
+    "Fe41O56",
+    0.0053
+   ],
+   "Fe23.28O32": [
+    "Fe41O56",
+    0.0031
+   ],
+   "Fe23.44O32": [
+    "Fe41O56",
+    0.0002
+   ],
+   "Fe7.784O12": [
+    "Fe2O3",
+    0.0131
+   ],
+   "Ga21.336O32": [
+    "Ga2O3",
+    0.0001
+   ],
+   "Ga7.92O12": [
+    "Ga2O3",
+    0.0048
+   ],
+   "Ge1.96Bi24O40": [
+    "Ge(Bi3O5)4",
+    0.0012
+   ],
+   "Hf3.9848O8": [
+    "HfO2",
+    0.0017
+   ],
+   "In31.99952O47.99904": [
+    "In2O3",
+    0.0
+   ],
+   "Li10.66656Mn13.33344O32": [
+    "Li4Mn5O12",
+    0.0
+   ],
+   "Li3.996Fe20.004O32": [
+    "LiFe5O8",
+    0.0001
+   ],
+   "Li8.0008O4": [
+    "Li2O",
+    0.0
+   ],
+   "Mg15.712Co16.288O32": [
+    "MgCoO2",
+    0.009
+   ],
+   "Mn11.84Fe20.16O48": [
+    "Mn3Fe5O12",
+    0.004
+   ],
+   "Mn2.002V3.998O12": [
+    "MnV2O6",
+    0.0002
+   ],
+   "Mn8.0004Ni3.9996O16": [
+    "Mn2NiO4",
+    0.0
+   ],
+   "Mo3.9O8": [
+    "MoO2",
+    0.0112
+   ],
+   "Mo4.238Pb3.762O16": [
+    "MoPbO4",
+    0.0198
+   ],
+   "Na7.786C4O12": [
+    "Na2CO3",
+    0.012
+   ],
+   "Na7.834C4O12": [
+    "Na2CO3",
+    0.0093
+   ],
+   "Nb16.8O42": [
+    "Nb2O5",
+    0.0
+   ],
+   "Nb1Bi3O6.9984": [
+    "NbBi3O7",
+    0.0001
+   ],
+   "Ni0.96O1": [
+    "Ni15O16",
+    0.0118
+   ],
+   "Ni0.98O1": [
+    "NiO",
+    0.0101
+   ],
+   "Ni1.875O2": [
+    "Ni15O16",
+    0.0
+   ],
+   "Ni1O0.97": [
+    "NiO",
+    0.0152
+   ],
+   "Ni31.84O32": [
+    "NiO",
+    0.0025
+   ],
+   "Pb3.94W3.98O16": [
+    "PbWO4",
+    0.0045
+   ],
+   "Si1.74Bi24O40": [
+    "Si(Bi3O5)5",
+    0.0042
+   ],
+   "Ti3.968Fe8.032O20": [
+    "TiFe2O5",
+    0.002
+   ],
+   "V4Cr0.22O10.32": [
+    "V16CrO41",
+    0.0057
+   ],
+   "V4Cr0.26O10.39": [
+    "V16CrO41",
+    0.0056
+   ],
+   "Y6Mn6O17.704": [
+    "YMnO3",
+    0.008
+   ],
+   "Zn1.965O1.98": [
+    "ZnO",
+    0.0038
+   ],
+   "Zn1.96O2": [
+    "ZnO",
+    0.0101
+   ],
+   "Zn1.97O2": [
+    "ZnO",
+    0.0076
+   ],
+   "Zn2O1.94": [
+    "ZnO",
+    0.0152
+   ]
+  }
+ },
+ "unmerged_L1_0.02_to_0.05": {
+  "n": 21,
+  "map": {
+   "Bi35W5O67.52": [
+    "Bi17(WO11)3",
+    0.0202
+   ],
+   "Co11O16": [
+    "Co23O32",
+    0.0215
+   ],
+   "Fe11.1O18": [
+    "Fe2O3",
+    0.0371
+   ],
+   "Fe22.484O32": [
+    "Fe41O56",
+    0.02
+   ],
+   "Fe5O8": [
+    "Fe2O3",
+    0.0308
+   ],
+   "Ge2.6823O6": [
+    "GeO2",
+    0.0488
+   ],
+   "Li7.008Mn4.38O12": [
+    "Li3Mn2O5",
+    0.0262
+   ],
+   "Mg12.4Fe12.8O32": [
+    "Mg3Fe3O8",
+    0.024
+   ],
+   "Mg3.8Cu0.2O4": [
+    "Mg9CuO10",
+    0.05
+   ],
+   "Mn0.24Ni3.76O4": [
+    "Mn(Ni9O10)2",
+    0.0256
+   ],
+   "Mn0.8Ni30.4O32": [
+    "Mn(Ni9O10)2",
+    0.0389
+   ],
+   "Mn3.776O4": [
+    "MnO",
+    0.0288
+   ],
+   "Ni1O0.96": [
+    "NiO",
+    0.0204
+   ],
+   "Sn1.808O4": [
+    "SnO2",
+    0.0441
+   ],
+   "Sn1.824O4": [
+    "SnO2",
+    0.0403
+   ],
+   "Ti1.856O4": [
+    "TiO2",
+    0.0328
+   ],
+   "Ti1.872O4": [
+    "TiO2",
+    0.0291
+   ],
+   "Ti3.5804O8": [
+    "TiO2",
+    0.0483
+   ],
+   "Ti4.32Fe7.68O20": [
+    "TiFe2O5",
+    0.02
+   ],
+   "Zr3.728O8": [
+    "ZrO2",
+    0.0309
+   ],
+   "Zr3.776O8": [
+    "ZrO2",
+    0.0254
+   ]
+  },
+  "note": "for information: off-stoichiometric products just outside the frozen tolerance"
+ }
+}

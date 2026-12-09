@@ -1,0 +1,29 @@
+{
+ "script": "research/wm1/power.py",
+ "git_commit": "cd6ef9f",
+ "wm0_taskA": {
+  "n1": 390,
+  "n0": 265
+ },
+ "a2": {
+  "n1": 128,
+  "n0": 518
+ },
+ "hm_scale_A2_over_wm0A_at_auc0.70": 1.379,
+ "pairs": {
+  "rule_dE_mp - tammann": {
+   "wm0_taskA_paired_boot_se": 0.032,
+   "A2_scaled_se": 0.0441,
+   "A2_ci_halfwidth": 0.086,
+   "A2_mde_80pct_power": 0.123
+  },
+  "rule_dE_uma - rule_dE_mp": {
+   "wm0_taskA_paired_boot_se": 0.0141,
+   "A2_scaled_se": 0.0194,
+   "A2_ci_halfwidth": 0.038,
+   "A2_mde_80pct_power": 0.054
+  }
+ },
+ "wm0_taskA_tammann_boot_se": 0.0205,
+ "A2_single_auroc_ci_halfwidth": 0.055
+}
