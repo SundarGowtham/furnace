@@ -216,7 +216,7 @@
    "id": "X_WM1",
    "type": "experiment",
    "date": "2026-12-09",
-   "status": "planned",
+   "status": "done",
    "family": "world-model",
    "phase": "WM1",
    "label": "WM-1: fixed phase labels, A1/A2 tasks, finite-temperature free energy vs 0 K energy and Tammann",
@@ -227,8 +227,62 @@
      "C_rules_chance": -1
     }
    },
-   "src": "misc/WM1_PROMPTS.md; docs/WM1_PREREG.md",
-   "note": "Registered 2026-12-09 before any WM-1 computation. Same data as WM-0 (D_PG), new method (finite-T free energy) and new unit of answer (A2 cross-reaction label): a tight revisit."
+   "src": "misc/WM1_PROMPTS.md; docs/WM1_PREREG.md; docs/WM1_RESULTS.md; results/wm1/stage0_labels.json; results/wm1/power_mde.json; results/wm1/stage2_free_energy.json; results/wm1/stage3_scores.json; results/wm1/stage3_explore_E.json",
+   "note": "Registered 2026-12-09 before any WM-1 computation. Same data as WM-0 (D_PG), new method (finite-T free energy) and new unit of answer (A2 cross-reaction label): a tight revisit. Ran 2026-12-09 per prereg 919c5d4: P-W1-1 and P-W1-2 fail (negative differences), P-W1-3 holds under merge and fails under distinct."
+  },
+  {
+   "id": "R_W1-1",
+   "type": "result",
+   "label": "P-W1-1 fails: on A2 (128/646) finite-T dG_cross (MP) minus 0 K dE0 on the same candidates -0.066 [-0.122,-0.014]",
+   "verdict": "fail",
+   "q": "Q1",
+   "date": "2026-12-09",
+   "src": "docs/WM1_RESULTS.md Stage 3"
+  },
+  {
+   "id": "R_W1-2",
+   "type": "result",
+   "label": "P-W1-2 fails: on A2 dG_cross(T) (MP) 0.604 vs Tammann 0.699, diff -0.095 [-0.170,-0.023] (MDE ~0.12; effect negative, not underpowered); same verdict at e_hull<=0.05 and on the 623 defined rows",
+   "verdict": "fail",
+   "q": "Q1",
+   "date": "2026-12-09",
+   "src": "docs/WM1_RESULTS.md Stage 3"
+  },
+  {
+   "id": "R_W1-3",
+   "type": "result",
+   "label": "P-W1-3 holds under merge: on A1 (296/655) dG_single (MP) AUROC 0.605 [0.546,0.658]; but below the 0 K rule (-0.086)",
+   "verdict": "pass",
+   "q": "Q1",
+   "date": "2026-12-09",
+   "src": "docs/WM1_RESULTS.md Stage 3"
+  },
+  {
+   "id": "R_W1lab",
+   "type": "result",
+   "label": "Secondary [C]: under the distinct label rule P-W1-3 fails (0.529 [0.472,0.579]); A2 labels identical under all rules, so P-W1-1/2 agreement is automatic",
+   "verdict": "finding",
+   "q": "Q1",
+   "date": "2026-12-09",
+   "src": "docs/WM1_RESULTS.md Secondary 1"
+  },
+  {
+   "id": "R_W1sec",
+   "type": "result",
+   "label": "Secondary [C]: UMA dG_cross improves on UMA 0 K (+0.040 [0.002,0.081]) and ties Tammann (+0.015 [-0.051,0.080]); GBT on dG+T+Tammann beats Tammann +0.074 [0.032,0.112]; carbonate pairs dG-Tammann +0.074 [-0.048,0.196], oxide-only -0.142 [-0.231,-0.054]",
+   "verdict": "finding",
+   "q": "Q1",
+   "date": "2026-12-09",
+   "src": "docs/WM1_RESULTS.md Secondary 4-6"
+  },
+  {
+   "id": "R_W1e",
+   "type": "result",
+   "label": "[E] At matched temperature every energy rule beats Tammann (points: Tammann 0.617, dG MP 0.647, dE0 MP 0.688, dG UMA 0.744); verdicts stable for p(H2O) 0.001-0.03; UMA's carbonate and CO2 over-binding stop cancelling against tabulated CO2",
+   "verdict": "finding",
+   "q": "Q1",
+   "date": "2026-12-09",
+   "src": "docs/WM1_RESULTS.md Follow-ups [E]"
   }
  ],
  "edges": [
@@ -410,6 +464,77 @@
    "type": "attacks",
    "w": 0.15,
    "note": "[E] WM-0: on cross-reactions the 0 K energy rule (0.717) does not beat Tammann (0.726); the 0 K energy omits gas entropy and temperature"
+  },
+  {
+   "s": "X_WM1",
+   "t": "R_W1-1",
+   "type": "yields"
+  },
+  {
+   "s": "X_WM1",
+   "t": "R_W1-2",
+   "type": "yields"
+  },
+  {
+   "s": "X_WM1",
+   "t": "R_W1-3",
+   "type": "yields"
+  },
+  {
+   "s": "X_WM1",
+   "t": "R_W1lab",
+   "type": "yields"
+  },
+  {
+   "s": "X_WM1",
+   "t": "R_W1sec",
+   "type": "yields"
+  },
+  {
+   "s": "X_WM1",
+   "t": "R_W1e",
+   "type": "yields"
+  },
+  {
+   "s": "R_W1-2",
+   "t": "C_thermo",
+   "type": "attacks",
+   "w": 0.5,
+   "note": "pre-registered key test fails with the difference's CI below 0 (MP energies)"
+  },
+  {
+   "s": "R_W1-1",
+   "t": "C_thermo",
+   "type": "attacks",
+   "w": 0.25,
+   "note": "finite T makes the MP rule worse than 0 K on the same candidates"
+  },
+  {
+   "s": "R_W1sec",
+   "t": "C_thermo",
+   "type": "supports",
+   "w": 0.15,
+   "note": "UMA dG ties Tammann; energies + T in a GBT beat Tammann; carbonate pairs point the right way"
+  },
+  {
+   "s": "R_W1e",
+   "t": "C_thermo",
+   "type": "supports",
+   "w": 0.1,
+   "note": "[E] within a temperature, energy rules rank better than Tammann (point estimates)"
+  },
+  {
+   "s": "R_W1-1",
+   "t": "C_rules_chance",
+   "type": "attacks",
+   "w": 0.15,
+   "note": "0 K cross-candidate energy rule (MP) scores 0.670 [0.629,0.709] on A2, above chance"
+  },
+  {
+   "s": "R_W1lab",
+   "t": "Q1",
+   "type": "motivates",
+   "note": "phase identity of single-cation off-stoichiometric oxides decides the A1 check"
   }
  ]
 }

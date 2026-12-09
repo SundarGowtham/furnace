@@ -1,0 +1,153 @@
+{
+ "script": "research/wm1/stage3_explore.py",
+ "git_commit": "919c5d4",
+ "tag": "[E] all results post hoc",
+ "spearman_with_T_A2": {
+  "n": 646,
+  "dG_cross_mp": 0.1877,
+  "dE0_cross_mp": 0.0454,
+  "dG_cross_uma": 0.0263,
+  "dE0_cross_uma": 0.1642,
+  "tammann": 0.3886
+ },
+ "argmin_cross_candidate_gas_MP": {
+  "at_T": {
+   "no gas": 144,
+   "releases H2O": 113,
+   "releases O2": 112,
+   "releases CO2": 96,
+   "consumes O2": 72,
+   "releases H2O+N2": 32,
+   "null": 23,
+   "releases H2O+O2": 18,
+   "releases CO2+H2O": 13,
+   "releases CO2+O2": 9,
+   "consumes CO2": 8,
+   "releases CO2+H2O+O2": 2,
+   "consumes H2O": 2,
+   "consumes CO2+O2": 1,
+   "releases CO2+H2O+N2": 1
+  },
+  "0K": {
+   "no gas": 126,
+   "releases H2O": 113,
+   "consumes O2": 113,
+   "releases O2": 90,
+   "releases CO2": 85,
+   "releases H2O+N2": 32,
+   "null": 23,
+   "releases H2O+O2": 15,
+   "releases CO2+O2": 12,
+   "consumes CO2": 11,
+   "releases CO2+H2O": 7,
+   "consumes CO2+O2": 7,
+   "consumes H2O": 6,
+   "consumes CO2+H2O": 2,
+   "releases CO2+H2O+O2": 2,
+   "releases CO2+H2O+N2": 1,
+   "consumes H2O+O2": 1
+  }
+ },
+ "temperature_matched_auroc_A2": {
+  "tammann": {
+   "auroc": 0.6169,
+   "n_reactions": 646,
+   "n_temperatures": 9
+  },
+  "dG_cross_mp": {
+   "auroc": 0.6469,
+   "n_reactions": 623,
+   "n_temperatures": 9
+  },
+  "dE0_cross_mp": {
+   "auroc": 0.6884,
+   "n_reactions": 623,
+   "n_temperatures": 9
+  },
+  "dG_cross_uma": {
+   "auroc": 0.744,
+   "n_reactions": 623,
+   "n_temperatures": 9
+  },
+  "dE0_cross_uma": {
+   "auroc": 0.7092,
+   "n_reactions": 623,
+   "n_temperatures": 9
+  }
+ },
+ "temperatures": {
+  "473": 262,
+  "573": 33,
+  "673": 85,
+  "773": 102,
+  "973": 18,
+  "1073": 13,
+  "1173": 25,
+  "1273": 54,
+  "1373": 54
+ },
+ "A2_dG_cross_by_gas_exchange": {
+  "n_reactions": 646,
+  "n_pos": 128,
+  "base_rate": 0.1981,
+  "scores": {
+   "tammann": {
+    "point": 0.6992,
+    "ci95": [
+     0.6511,
+     0.7455
+    ],
+    "n_rows": 1162,
+    "n_reactions": 646
+   },
+   "dG_cross_mp": {
+    "point": 0.6044,
+    "ci95": [
+     0.5463,
+     0.6608
+    ],
+    "n_rows": 1162,
+    "n_reactions": 646
+   },
+   "dG_cross_mp_gasrelease": {
+    "point": 0.4655,
+    "ci95": [
+     0.4028,
+     0.5309
+    ],
+    "n_rows": 1162,
+    "n_reactions": 646
+   },
+   "dG_cross_mp_nogasrelease": {
+    "point": 0.5869,
+    "ci95": [
+     0.5302,
+     0.6376
+    ],
+    "n_rows": 1162,
+    "n_reactions": 646
+   }
+  },
+  "diffs": {
+   "dG_cross_mp_nogasrelease - tammann": {
+    "point": -0.1122,
+    "ci95": [
+     -0.1882,
+     -0.038
+    ]
+   },
+   "dG_cross_mp_nogasrelease - dG_cross_mp": {
+    "point": -0.0174,
+    "ci95": [
+     -0.0862,
+     0.0473
+    ]
+   }
+  },
+  "gbt_hyperparams": null,
+  "n_defined": {
+   "dG_cross_mp_gasrelease": 584,
+   "dG_cross_mp_nogasrelease": 289
+  }
+ }
+}

@@ -1,8 +1,8 @@
 {
  "credence": {
   "C_robust": 0.702,
-  "C_rules_chance": 0.633,
-  "C_thermo": 0.436,
+  "C_rules_chance": 0.571,
+  "C_thermo": 0.247,
   "C_learned": 0.197
  },
  "headline": [
@@ -117,6 +117,61 @@
    "value": 0.15,
    "d_headline": 0.0,
    "d_root": 0.0
+  },
+  {
+   "param": "w",
+   "name": "R_W1-2 -att-> C_thermo",
+   "ref": [
+    "R_W1-2",
+    "C_thermo"
+   ],
+   "value": 0.5,
+   "d_headline": 0.0,
+   "d_root": 0.0
+  },
+  {
+   "param": "w",
+   "name": "R_W1-1 -att-> C_thermo",
+   "ref": [
+    "R_W1-1",
+    "C_thermo"
+   ],
+   "value": 0.25,
+   "d_headline": 0.0,
+   "d_root": 0.0
+  },
+  {
+   "param": "w",
+   "name": "R_W1sec -sup-> C_thermo",
+   "ref": [
+    "R_W1sec",
+    "C_thermo"
+   ],
+   "value": 0.15,
+   "d_headline": 0.0,
+   "d_root": 0.0
+  },
+  {
+   "param": "w",
+   "name": "R_W1e -sup-> C_thermo",
+   "ref": [
+    "R_W1e",
+    "C_thermo"
+   ],
+   "value": 0.1,
+   "d_headline": 0.0,
+   "d_root": 0.0
+  },
+  {
+   "param": "w",
+   "name": "R_W1-1 -att-> C_rules_chance",
+   "ref": [
+    "R_W1-1",
+    "C_rules_chance"
+   ],
+   "value": 0.15,
+   "d_headline": 0.0,
+   "d_root": 0.0
   }
  ],
  "revisits": {
@@ -143,10 +198,17 @@
     "x": "X_WM1",
     "label": "WM-1: fixed phase labels, A1/A2 tasks, finite-temperature free energy vs 0 K energy and Tammann",
     "date": "2026-12-09",
-    "status": "planned",
+    "status": "done",
     "scale": 3.5,
-    "verdicts": [],
-    "class": "tight? (predicted)"
+    "verdicts": [
+     "fail",
+     "fail",
+     "pass",
+     "finding",
+     "finding",
+     "finding"
+    ],
+    "class": "tight"
    }
   ]
  },
@@ -159,33 +221,28 @@
  },
  "topology": {
   "question_loops": {
-   "Q1": 1
+   "Q1": 2
   },
   "loop_examples": {
    "Q1": [
     [
-     "X_WM0",
-     "R_W0gate",
+     "X_WM1",
+     "R_W1lab",
      "Q1"
+    ],
+    [
+     "R_W0gate",
+     "Q1",
+     "X_WM0"
     ]
    ]
   },
   "betti0": 1,
-  "betti1_cycle_rank": 9,
-  "n_nodes": 24,
-  "n_edges": 32
+  "betti1_cycle_rank": 15,
+  "n_nodes": 30,
+  "n_edges": 44
  },
- "swings": [
-  {
-   "x": "X_WM1",
-   "label": "WM-1: fixed phase labels, A1/A2 tasks, finite-temperature free energy vs 0 K energy and Tammann",
-   "effective_strength": 0.428,
-   "swing_all_claims": 0.778,
-   "swing_headline": 0.0,
-   "root_if_pass": 0.197,
-   "root_if_fail": 0.197
-  }
- ],
+ "swings": [],
  "trajectory": [
   {
    "date": "2026-12-08",
@@ -199,6 +256,19 @@
     "C_thermo": 0.436
    },
    "headline_movement": 0.0
+  },
+  {
+   "date": "2026-12-09",
+   "experiments": [
+    "X_WM1"
+   ],
+   "credence": {
+    "C_learned": 0.197,
+    "C_robust": 0.702,
+    "C_rules_chance": 0.571,
+    "C_thermo": 0.247
+   },
+   "headline_movement": 0.0
   }
  ],
  "tensions": {
@@ -206,9 +276,16 @@
    {
     "claim": "C_rules_chance",
     "for": 0.528,
-    "against": 0.257,
-    "balance": 0.486,
-    "p": 0.633
+    "against": 0.385,
+    "balance": 0.729,
+    "p": 0.571
+   },
+   {
+    "claim": "C_thermo",
+    "for": 0.214,
+    "against": 0.771,
+    "balance": 0.278,
+    "p": 0.247
    },
    {
     "claim": "C_learned",
@@ -218,6 +295,29 @@
     "p": 0.197
    }
   ],
-  "reversals": []
+  "reversals": [
+   {
+    "claim": "C_rules_chance",
+    "earlier": "R_W0e",
+    "earlier_date": "2026-12-08",
+    "earlier_sign": 1,
+    "later": "R_W1-1",
+    "later_date": "2026-12-09",
+    "later_sign": -1,
+    "status": "standing",
+    "weight": 0.128
+   },
+   {
+    "claim": "C_thermo",
+    "earlier": "R_W0e",
+    "earlier_date": "2026-12-08",
+    "earlier_sign": -1,
+    "later": "R_W1sec",
+    "later_date": "2026-12-09",
+    "later_sign": 1,
+    "status": "standing",
+    "weight": 0.128
+   }
+  ]
  }
 }
